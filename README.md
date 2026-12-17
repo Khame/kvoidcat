@@ -2,6 +2,7 @@
 
 Public catalog releases for KVoidCat. Catalogs are updated daily.
 
+- Web catalogue: [kvoidcat.khame.dev](https://kvoidcat.khame.dev)
 - Latest catalog: [catalog-latest.json](https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json)
 - Dated catalogs: [Releases](https://github.com/Khame/kvoidcat/releases)
 - New package history: [kvoidcat-new-packages.md](kvoidcat-new-packages.md)
