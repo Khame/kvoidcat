@@ -8,4 +8,3 @@ Public catalog releases for KVoidCat.
 - Latest report: [report.md](https://github.com/Khame/kvoidcat/releases/latest/download/report.md)
 
 This repository contains catalog data, reports and update history only.
-Source code is kept in a private development repository.
