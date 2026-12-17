@@ -1,10 +1,133 @@
 # KVoidCat catalog
 
-Public catalog releases for KVoidCat.
+Public catalog releases for KVoidCat. Catalogs are updated daily.
 
 - Latest catalog: [catalog-latest.json](https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json)
 - Dated catalogs: [Releases](https://github.com/Khame/kvoidcat/releases)
 - New package history: [kvoidcat-new-packages.md](kvoidcat-new-packages.md)
 - Latest report: [report.md](https://github.com/Khame/kvoidcat/releases/latest/download/report.md)
+
+## Categories
+
+```text
+Audio & Video: music, video and streaming
+├── players
+├── editors
+├── recording
+├── production
+├── streaming
+└── converters
+
+Development: programming, compilers and build tools
+├── ides
+├── compilers
+├── build-tools
+├── debuggers
+├── version-control
+└── testing
+
+Education: learning, teaching and reference
+├── learning
+├── teaching
+└── reference
+
+Games: emulators, engines and game tools
+├── emulators
+├── engines
+└── tools
+
+Graphics: image editors, 3D and design
+├── image-editors
+├── viewers
+├── vector
+├── 3d
+├── photography
+└── scanning
+
+Network: browsers, mail, chat and VPN
+├── browsers
+├── mail
+├── chat
+├── file-sharing
+├── torrent
+├── vpn
+├── remote-access
+├── monitoring
+└── download
+
+Office: documents, PDF, finance and calendar
+├── word-processing
+├── spreadsheets
+├── presentations
+├── pdf
+├── finance
+└── calendar
+
+Science & Math: math, science, GIS and CAD
+├── math
+├── physics
+├── chemistry
+├── astronomy
+├── biology
+├── gis
+└── cad
+
+System: settings, security, boot and backup
+├── settings
+├── administration
+├── security
+├── virtualization
+├── boot
+├── filesystems
+└── backup
+
+Utilities: editors, terminals, file and disk tools
+├── editors
+├── file-managers
+├── terminals
+├── archivers
+├── accessibility
+├── text-tools
+└── disk-utils
+
+Ham Radio: SDR and radio logging
+├── sdr
+└── logging
+
+Libraries: GUI toolkits and shared libraries
+├── gui-toolkits
+├── multimedia
+├── networking
+└── system
+
+Servers & Databases: databases, web and mail servers
+├── databases
+├── web-servers
+├── mail-servers
+├── dns
+└── storage
+
+Desktop Environments & WMs: desktops, window managers and compositors
+├── environments
+├── window-managers
+└── compositors
+
+Fonts & Themes: fonts, icons, themes and cursors
+├── fonts
+├── icons
+├── themes
+└── cursors
+
+Kernel, Drivers & Firmware: kernel, drivers and firmware
+├── kernel
+├── drivers
+└── firmware
+
+Documentation: man pages and docs
+├── man-pages
+└── docs
+
+Other: unclassified packages
+```
 
 This repository contains catalog data, reports and update history only.
