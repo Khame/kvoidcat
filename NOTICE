@@ -1,0 +1,93 @@
+# Notices
+
+kvoidcat
+Copyright (c) 2026 Khame
+
+This file summarizes the licenses and third-party notices for kvoidcat.
+The binding texts are `LICENSE`, `LICENSE-DATA` and the licenses cited in
+`SOURCES.md`.
+
+## Code
+
+The kvoidcat source code is licensed under the MIT License. See `LICENSE`.
+
+## Project data
+
+The taxonomy, mappings, rules, overrides and the catalog layer authored by
+the project are dedicated to the public domain under CC0 1.0 Universal.
+See `LICENSE-DATA`.
+
+The dedication does not cover category labels or other metadata taken from
+third-party repositories. Those remain subject to the terms of their
+sources.
+
+## Third-party data
+
+kvoidcat derives category labels from the package repositories listed in
+`SOURCES.md`. The labels are short factual metadata, such as Debian's
+`Section` field, Gentoo's category or FreeBSD's `CATEGORIES` list. kvoidcat
+does not redistribute source code, patches, build scripts or package
+contents.
+
+## Package repository inventories
+
+The catalogue reads package inventories from the repositories configured in
+`repositories.json`:
+
+- Official Void Linux repositories (`current`, `nonfree`, `multilib`,
+  `multilib/nonfree`, `debug`) at `repo-default.voidlinux.org`. Package
+  metadata remains under the terms of each package.
+- The Khame XBPS repository at `https://khame.github.io/void-packages/`, an
+  owner-maintained binary repository and not an official Void Linux
+  repository. The repository files are MIT licensed; package metadata remains
+  under each package's license.
+- oSoWoSo VUR at `https://github.com/oSoWoSo/VUR`, a community template
+  collection distributed under its `COPYING` license (BSD-2-Clause-style).
+  Template presence is recorded as `template` availability and does not prove
+  a published or accessible binary package.
+- Awesome Void Linux at
+  `https://github.com/oSoWoSo/awesome-void-linux` (website
+  `https://void.osowoso.org/`), a curated discovery index distributed under
+  GPL-3.0. Only entry names, URLs, short descriptions, section headings and
+  source filenames are extracted into the optional top-level `discovery` list.
+  Discovery entries are not packages and never prove binary or template
+  availability.
+
+Official, owner, community and discovery source metadata is kept distinct in
+the optional per-package `repositories` map, the top-level `repositories`
+metadata and the optional top-level `discovery` list.
+
+## Repology
+
+Some category labels come from [Repology](https://repology.org/). Repology's
+code is licensed under GPL-3.0-or-later. The service does not publish a
+license for its data as of 9 December 2026. Its maintainer stated the
+intended terms in "Specify data license"
+([repology/repology-rs#108](https://github.com/repology/repology-rs/issues/108)),
+writing that "Repology does not impose any additional restrictions on
+aggregate data (e.g. CC0)".
+
+kvoidcat relies on that statement for the packages whose category came
+from Repology. The categories themselves originate in the source
+repositories listed in `SOURCES.md`.
+
+## Web export
+
+The optional web export adds `short_desc`, `homepage` and `version` from
+the Void Linux repodata. The void-packages tree is distributed under its
+`COPYING` license (BSD-2-Clause). Package descriptions and homepages remain
+subject to the terms of the respective packages.
+
+## Trademarks
+
+Debian, Ubuntu, Gentoo, FreeBSD, NetBSD, pkgsrc, Slackware, SlackBuilds.org,
+Void Linux, PyPI, AppStream and Repology are trademarks or registered
+trademarks of their respective owners. kvoidcat uses these names only to
+describe the data sources. It is an independent project and is not
+affiliated with, sponsored by or endorsed by any of them.
+
+## No warranty
+
+The catalog is provided as is, without warranty of any kind. It is
+informational metadata and does not replace the package manager's own
+records.
