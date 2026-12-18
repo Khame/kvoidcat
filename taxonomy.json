@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "tags": [
+    "lang:python", "lang:perl", "lang:rust", "lang:lua", "lang:ruby",
+    "lang:nodejs", "toolkit:gtk", "toolkit:qt", "nonfree"
+  ],
+  "tag_compatibility": {
+    "lang:python": ["*"], "lang:perl": ["*"], "lang:rust": ["*"],
+    "lang:lua": ["*"], "lang:ruby": ["*"], "lang:nodejs": ["*"]
+  },
+  "tag_exclusive_groups": {
+    "language": [
+      "lang:python", "lang:perl", "lang:rust", "lang:lua",
+      "lang:ruby", "lang:nodejs"
+    ]
+  },
+  "mains": [
+    {"id": "audio-video", "name": "Audio & Video", "subs": ["players", "editors", "recording", "production", "streaming", "converters"]},
+    {"id": "development", "name": "Development", "subs": ["ides", "compilers", "build-tools", "debuggers", "version-control", "testing"]},
+    {"id": "education", "name": "Education", "subs": ["learning", "teaching", "reference"]},
+    {"id": "games", "name": "Games", "subs": ["emulators", "engines", "tools"]},
+    {"id": "graphics", "name": "Graphics", "subs": ["image-editors", "viewers", "vector", "3d", "photography", "scanning"]},
+    {"id": "network", "name": "Network", "subs": ["browsers", "mail", "chat", "file-sharing", "torrent", "vpn", "remote-access", "monitoring", "download"]},
+    {"id": "office", "name": "Office", "subs": ["word-processing", "spreadsheets", "presentations", "pdf", "finance", "calendar"]},
+    {"id": "science-math", "name": "Science & Math", "subs": ["math", "physics", "chemistry", "astronomy", "biology", "gis", "cad"]},
+    {"id": "system", "name": "System", "subs": ["settings", "administration", "security", "virtualization", "boot", "filesystems", "backup"]},
+    {"id": "utilities", "name": "Utilities", "subs": ["editors", "file-managers", "terminals", "archivers", "accessibility", "text-tools", "disk-utils"]},
+    {"id": "ham-radio", "name": "Ham Radio", "subs": ["sdr", "logging"]},
+    {"id": "libraries", "name": "Libraries", "subs": ["gui-toolkits", "multimedia", "networking", "system"]},
+    {"id": "servers-databases", "name": "Servers & Databases", "subs": ["databases", "web-servers", "mail-servers", "dns", "storage"]},
+    {"id": "desktop-environments", "name": "Desktop Environments & WMs", "subs": ["environments", "window-managers", "compositors"]},
+    {"id": "fonts-themes", "name": "Fonts & Themes", "subs": ["fonts", "icons", "themes", "cursors"]},
+    {"id": "kernel-drivers-firmware", "name": "Kernel, Drivers & Firmware", "subs": ["kernel", "drivers", "firmware"]},
+    {"id": "documentation", "name": "Documentation", "subs": ["man-pages", "docs"]},
+    {"id": "other", "name": "Other", "subs": []}
+  ]
+}
