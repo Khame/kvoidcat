@@ -18,7 +18,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 200,
-      "pattern": "^[A-Za-z0-9][A-Za-z0-9+._-]*$"
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9+._-]*$(?![\\s\\S])"
     },
     "kind": {
       "enum": [
@@ -83,7 +83,8 @@
       "items": {
         "type": "string",
         "maxLength": 2048,
-        "pattern": "^https://[^\\s]+$"
+        "pattern": "^https://[^\\s]+$(?![\\s\\S])",
+        "format": "uri"
       }
     }
   },
