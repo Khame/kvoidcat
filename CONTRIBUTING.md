@@ -31,7 +31,7 @@ Example (illustrative only; do not submit this placeholder):
 }
 ```
 
-Fields: `version` must be 1; `package` must match the filename exactly; `kind` is override or extra; `cat`, optional `sub` and optional `tags` use the published taxonomy; `reason` is required; optional `evidence` is a list of HTTPS URLs. Omit unused optional fields.
+Fields: `version` must be 1; `package` must match the filename exactly; `kind` is override or extra; `cat`, optional `sub` and optional `tags` use the published taxonomy; `reason` is required; `evidence` is a list of HTTPS URLs, required and nonempty for `extra` and optional for `override`. Omit unused optional fields.
 
 Do not submit secrets, personal information, executable code, changes to taxonomy/schema/workflows or fabricated evidence. To retract an accepted contribution or propose changes to the taxonomy, contact the maintainer instead of deleting a contribution file.
 
@@ -40,3 +40,5 @@ Do not submit secrets, personal information, executable code, changes to taxonom
 Public CI checks the file format, allowed paths and taxonomy using the base branch schema. The released catalog is only a preliminary inventory reference; unavailable or uncertain package membership is inconclusive, not proof of acceptance. The private development repository will perform authoritative repository, identity, conflict and classification checks before publication. Maintainer overrides take precedence. No PR is automatically merged or published.
 
 Contributions to the catalog data are submitted under [LICENSE-DATA](LICENSE-DATA). Only submit information you have the right to contribute.
+
+See [contributions/README.md](contributions/README.md) for override/extra examples and a local external-validator command. Issues can also request a separate review of taxonomy, rules or mappings; ordinary package PRs cannot change these.

@@ -1,0 +1,14 @@
+name: Propose a rule or mapping change
+description: Request a separate review of classification logic or source mappings.
+title: "Rule or mapping proposal: "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Current behavior, expected behavior and evidence
+      description: Include exact package names and relevant upstream or distribution category evidence.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Classification code, rules and mappings remain in the private development repository. Do not attach secrets or private source files.

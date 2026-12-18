@@ -145,3 +145,7 @@ affiliated with, sponsored by or endorsed by any of them.
 Write to khame.dev@protonmail.com if a source is missing, misattributed or
 used beyond its terms. Include the package name and the source ID from the
 catalog.
+
+Community classification contributions
+--------------------------------------
+Package classification proposals submitted through public pull requests are data contributions under LICENSE-DATA (CC0 1.0). Their acceptance and later publication require maintainer review and authoritative private validation. Contribution provenance is kept separately from classification logic.
