@@ -1,0 +1,14 @@
+name: Propose a taxonomy change
+description: Request a separate maintainer review of categories, subcategories or tags.
+title: "Taxonomy proposal: "
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change and affected packages
+      description: Explain why the current taxonomy cannot represent these packages.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Taxonomy changes are outside ordinary package contribution PRs and require separate review.

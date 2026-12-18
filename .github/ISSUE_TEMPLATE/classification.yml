@@ -1,0 +1,23 @@
+name: Incorrect classification
+description: Report a package classified under the wrong category.
+title: "Classification: "
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Exact package name
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Current and proposed classification
+      description: Choose the proposed category, optional subcategory and tags from taxonomy.json.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reason and upstream evidence
+    validations:
+      required: true

@@ -91,3 +91,7 @@ affiliated with, sponsored by or endorsed by any of them.
 The catalog is provided as is, without warranty of any kind. It is
 informational metadata and does not replace the package manager's own
 records.
+
+Community classification contributions
+--------------------------------------
+Package classification proposals submitted through public pull requests are data contributions under LICENSE-DATA (CC0 1.0). Their acceptance and later publication require maintainer review and authoritative private validation. Contribution provenance is kept separately from classification logic.

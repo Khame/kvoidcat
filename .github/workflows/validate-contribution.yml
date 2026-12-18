@@ -1,0 +1,98 @@
+name: Validate package contributions
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: contribution-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out merge ref
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Install JSON Schema validator
+        run: |
+          python3 -m venv "$RUNNER_TEMP/validator"
+          "$RUNNER_TEMP/validator/bin/pip" install --disable-pip-version-check --no-input "check-jsonschema==0.40.0" "rfc3986-validator==0.1.1"
+      - name: Validate changed contribution files
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+          work=$(mktemp -d)
+          summary="${GITHUB_STEP_SUMMARY:-/dev/null}"
+          finish() {
+            result=$?
+            if [[ "$result" -ne 0 ]]; then
+              echo 'Validation failed. Check the first failing step above; no data was accepted or published.' >> "$summary"
+            fi
+            rm -rf "$work"
+          }
+          trap finish EXIT
+          echo '## Package contribution validation' >> "$summary"
+          echo 'Public checks are preliminary; private inventory validation and maintainer review are required.' >> "$summary"
+          mkdir "$work/instances"
+          git show "$BASE_SHA:contributions/schema.json" > "$work/schema.json"
+          base=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
+          git diff --name-status -z --no-renames "$base" "$HEAD_SHA" > "$work/changes"
+          count=0
+          while IFS= read -r -d '' status && IFS= read -r -d '' path; do
+            if [[ "$status" != A && "$status" != M ]]; then
+              echo "Only added or modified package contributions are allowed."
+              exit 1
+            fi
+            if [[ ! "$path" =~ ^contributions/packages/([A-Za-z0-9][A-Za-z0-9+._-]{0,199})\.json$ ]]; then
+              echo "Changes outside the package contribution directory require maintainer review."
+              exit 1
+            fi
+            package="${BASH_REMATCH[1]}"
+            mode=$(git ls-tree "$HEAD_SHA" -- "$path" | cut -d ' ' -f1)
+            [[ "$mode" == 100644 ]] || { echo "Only regular JSON files are allowed."; exit 1; }
+            size=$(git cat-file -s "$HEAD_SHA:$path")
+            [[ "$size" -le 32768 ]] || { echo "Contribution exceeds size limit."; exit 1; }
+            git show "$HEAD_SHA:$path" > "$work/instances/$package.json"
+            jq -e -s --arg package "$package" 'length == 1 and (.[0] | type == "object" and .package == $package)' "$work/instances/$package.json" >/dev/null
+            # jq enforces JSON syntax; the YAML loader additionally rejects duplicate keys.
+            "$RUNNER_TEMP/validator/bin/check-jsonschema" --force-filetype yaml --schemafile "$work/schema.json" "$work/instances/$package.json"
+            kind=$(jq -r '.kind' "$work/instances/$package.json")
+            proposal=$(jq -c '{cat, sub, tags}' "$work/instances/$package.json")
+            printf '\n### %s\n- Kind: %s\n- Format: valid\n- Proposed: `%s`\n' "$package" "$kind" "$proposal" >> "$summary"
+            count=$((count + 1))
+            [[ "$count" -le 100 ]] || { echo "Too many contributions in one PR."; exit 1; }
+          done < "$work/changes"
+          [[ "$count" -gt 0 ]] || { echo "No package contributions found."; exit 1; }
+          if curl --fail --silent --show-error --location --max-time 60 --max-filesize 100000000 https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json -o "$work/catalog.json" && jq -e '.packages | type == "object"' "$work/catalog.json" >/dev/null; then
+            while IFS= read -r -d '' file; do
+              package=$(jq -r '.package' "$file")
+              kind=$(jq -r '.kind' "$file")
+              if jq -e --arg p "$package" '.packages | has($p)' "$work/catalog.json" >/dev/null; then
+                current=$(jq -c --arg p "$package" '.packages[$p] | {cat, sub, tags, of}' "$work/catalog.json")
+                printf -- '- %s: released classification `%s`\n' "$package" "$current" >> "$summary"
+                if jq -e --arg p "$package" '.packages[$p].of != null' "$work/catalog.json" >/dev/null; then
+                  echo "Inconclusive: release lists an inheriting subpackage. Check its current base package; authoritative private validation is required." | tee -a "$summary"
+                elif [[ "$kind" == extra ]]; then
+                  echo "Inconclusive: extra appears in the released catalog; private review must distinguish an accepted extra from repository membership." | tee -a "$summary"
+                else
+                  echo "Inventory: found in release; exact repository membership still requires private validation." >> "$summary"
+                fi
+              else
+                echo "Inconclusive: package absent from released catalog; private repository validation is required." | tee -a "$summary"
+              fi
+            done < <(find "$work/instances" -maxdepth 1 -name '*.json' -print0)
+          else
+            echo "Inconclusive: released catalog unavailable; private review required." | tee -a "$summary"
+          fi
+          echo 'Format: valid. Public inventory checks may be inconclusive; see package results above.' >> "$summary"
+          echo "Public format validation passed; authoritative private validation is still required."

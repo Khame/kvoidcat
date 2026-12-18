@@ -1,0 +1,902 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "KVoidCat package contribution v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "package",
+    "kind",
+    "cat",
+    "reason"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "package": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9+._-]*$(?![\\s\\S])"
+    },
+    "kind": {
+      "enum": [
+        "override",
+        "extra"
+      ]
+    },
+    "cat": {
+      "enum": [
+        "audio-video",
+        "development",
+        "education",
+        "games",
+        "graphics",
+        "network",
+        "office",
+        "science-math",
+        "system",
+        "utilities",
+        "ham-radio",
+        "libraries",
+        "servers-databases",
+        "desktop-environments",
+        "fonts-themes",
+        "kernel-drivers-firmware",
+        "documentation",
+        "other"
+      ]
+    },
+    "sub": {
+      "type": "string",
+      "minLength": 1
+    },
+    "tags": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 9,
+      "items": {
+        "enum": [
+          "lang:python",
+          "lang:perl",
+          "lang:rust",
+          "lang:lua",
+          "lang:ruby",
+          "lang:nodejs",
+          "toolkit:gtk",
+          "toolkit:qt",
+          "nonfree"
+        ]
+      }
+    },
+    "reason": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000,
+      "pattern": "\\S"
+    },
+    "evidence": {
+      "type": "array",
+      "uniqueItems": true,
+      "maxItems": 10,
+      "items": {
+        "type": "string",
+        "maxLength": 2048,
+        "pattern": "^https://[^\\s]+$(?![\\s\\S])",
+        "format": "uri"
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "audio-video"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "players",
+              "editors",
+              "recording",
+              "production",
+              "streaming",
+              "converters"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "development"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "ides",
+              "compilers",
+              "build-tools",
+              "debuggers",
+              "version-control",
+              "testing"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "education"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "learning",
+              "teaching",
+              "reference"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "games"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "emulators",
+              "engines",
+              "tools"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "graphics"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "image-editors",
+              "viewers",
+              "vector",
+              "3d",
+              "photography",
+              "scanning"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "network"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "browsers",
+              "mail",
+              "chat",
+              "file-sharing",
+              "torrent",
+              "vpn",
+              "remote-access",
+              "monitoring",
+              "download"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "office"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "word-processing",
+              "spreadsheets",
+              "presentations",
+              "pdf",
+              "finance",
+              "calendar"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "science-math"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "math",
+              "physics",
+              "chemistry",
+              "astronomy",
+              "biology",
+              "gis",
+              "cad"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "system"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "settings",
+              "administration",
+              "security",
+              "virtualization",
+              "boot",
+              "filesystems",
+              "backup"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "utilities"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "editors",
+              "file-managers",
+              "terminals",
+              "archivers",
+              "accessibility",
+              "text-tools",
+              "disk-utils"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "ham-radio"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "sdr",
+              "logging"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "libraries"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "gui-toolkits",
+              "multimedia",
+              "networking",
+              "system"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "servers-databases"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "databases",
+              "web-servers",
+              "mail-servers",
+              "dns",
+              "storage"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "desktop-environments"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "environments",
+              "window-managers",
+              "compositors"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "fonts-themes"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "fonts",
+              "icons",
+              "themes",
+              "cursors"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "kernel-drivers-firmware"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "kernel",
+              "drivers",
+              "firmware"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "documentation"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "properties": {
+          "sub": {
+            "enum": [
+              "man-pages",
+              "docs"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "cat": {
+            "const": "other"
+          }
+        },
+        "required": [
+          "cat"
+        ]
+      },
+      "then": {
+        "not": {
+          "required": [
+            "sub"
+          ]
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:python"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:perl"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:python"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:rust"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:python"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:lua"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:python"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:ruby"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:python"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:nodejs"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:perl"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:rust"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:perl"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:lua"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:perl"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:ruby"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:perl"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:nodejs"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:rust"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:lua"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:rust"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:ruby"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:rust"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:nodejs"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:lua"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:ruby"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:lua"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:nodejs"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "not": {
+        "required": [
+          "tags"
+        ],
+        "properties": {
+          "tags": {
+            "allOf": [
+              {
+                "contains": {
+                  "const": "lang:ruby"
+                }
+              },
+              {
+                "contains": {
+                  "const": "lang:nodejs"
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "extra"
+          }
+        },
+        "required": [
+          "kind"
+        ]
+      },
+      "then": {
+        "required": [
+          "evidence"
+        ],
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

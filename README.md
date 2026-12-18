@@ -131,4 +131,8 @@ Documentation: man pages and docs
 Other: unclassified packages
 ```
 
-This repository contains catalog data, reports and update history only.
+This repository contains catalog data, reports, update history and the public contribution format. The classification engine remains private.
+
+## Contributions
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the preview contribution format. Production ingestion is not enabled yet.
