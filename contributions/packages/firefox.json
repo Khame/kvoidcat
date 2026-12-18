@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "package": "firefox",
+  "kind": "override",
+  "cat": "network",
+  "sub": "browsers",
+  "reason": "Test-only proposal for the deployed validation workflow; this PR will be closed without merging.",
+  "evidence": [
+    "https://www.mozilla.org/firefox/"
+  ]
+}
