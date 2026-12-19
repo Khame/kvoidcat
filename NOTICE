@@ -1,15 +1,15 @@
 # Notices
 
-kvoidcat
+KVoidCat
 Copyright (c) 2026 Khame
 
-This file summarizes the licenses and third-party notices for kvoidcat.
+This file summarizes the licenses and third-party notices for KVoidCat.
 The binding texts are `LICENSE`, `LICENSE-DATA` and the licenses cited in
 `SOURCES.md`.
 
 ## Code
 
-The kvoidcat source code is licensed under the MIT License. See `LICENSE`.
+The KVoidCat source code is licensed under the MIT License. See `LICENSE`.
 
 ## Project data
 
@@ -23,9 +23,9 @@ sources.
 
 ## Third-party data
 
-kvoidcat derives category labels from the package repositories listed in
+KVoidCat derives category labels from the package repositories listed in
 `SOURCES.md`. The labels are short factual metadata, such as Debian's
-`Section` field, Gentoo's category or FreeBSD's `CATEGORIES` list. kvoidcat
+`Section` field, Gentoo's category or FreeBSD's `CATEGORIES` list. KVoidCat
 does not redistribute source code, patches, build scripts or package
 contents.
 
@@ -67,7 +67,7 @@ intended terms in "Specify data license"
 writing that "Repology does not impose any additional restrictions on
 aggregate data (e.g. CC0)".
 
-kvoidcat relies on that statement for the packages whose category came
+KVoidCat relies on that statement for the packages whose category came
 from Repology. The categories themselves originate in the source
 repositories listed in `SOURCES.md`.
 
@@ -80,11 +80,9 @@ subject to the terms of the respective packages.
 
 ## Trademarks
 
-Debian, Ubuntu, Gentoo, FreeBSD, NetBSD, pkgsrc, Slackware, SlackBuilds.org,
-Void Linux, PyPI, AppStream and Repology are trademarks or registered
-trademarks of their respective owners. kvoidcat uses these names only to
-describe the data sources. It is an independent project and is not
-affiliated with, sponsored by or endorsed by any of them.
+Product and project names are used for identification; any associated trademarks belong to their respective owners. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+
+KVoidCat is independent and is not affiliated with, sponsored by or endorsed by the Void Linux project or the providers of its data sources.
 
 ## No warranty
 

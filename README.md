@@ -2,7 +2,9 @@
 
 Public catalog releases for KVoidCat. Catalogs are updated daily.
 
-KVoidCat is an unofficial catalogue for Void Linux, maintained independently by Khame. This project is separate from Void Linux and does not represent its maintainers.
+KVoidCat is an unofficial catalogue for Void Linux, maintained independently by Khame. It is not affiliated with or endorsed by the Void Linux project or its maintainers.
+
+Names and trademarks belong to their respective owners; see [NOTICE](NOTICE) for attribution.
 
 - Web catalogue: [kvoidcat.khame.dev](https://kvoidcat.khame.dev)
 - Latest catalog: [catalog-latest.json](https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json)

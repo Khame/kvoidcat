@@ -1,6 +1,6 @@
 # Data sources
 
-kvoidcat builds `catalog.json` from metadata that package repositories
+KVoidCat builds `catalog.json` from metadata that package repositories
 publish. This file records what the build takes from each source, where the
 source lives, and the terms attached to it.
 
@@ -85,7 +85,7 @@ open as of 9 December 2026:
 > AMDmi3, "Specify data license",
 > [repology/repology-rs#108](https://github.com/repology/repology-rs/issues/108)
 
-kvoidcat reads package names, source names, binary names and effective
+KVoidCat reads package names, source names, binary names and effective
 names from the dump only to match Void packages to Repology rows. It stores
 two values from a matching row: the repository name and the category value.
 It does not store or publish project identity data, descriptions,
@@ -134,11 +134,9 @@ file with the data.
 
 ## Trademarks
 
-Debian, Ubuntu, Gentoo, FreeBSD, NetBSD, pkgsrc, Slackware, SlackBuilds.org,
-Void Linux, PyPI, AppStream and Repology are trademarks or registered
-trademarks of their respective owners. kvoidcat uses these names only to
-describe the data sources. It is an independent project and is not
-affiliated with, sponsored by or endorsed by any of them.
+Product and project names are used for identification; any associated trademarks belong to their respective owners. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
+
+KVoidCat is independent and is not affiliated with, sponsored by or endorsed by the Void Linux project or the providers of its data sources.
 
 ## Reporting a problem
 
