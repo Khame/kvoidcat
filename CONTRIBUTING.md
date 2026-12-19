@@ -1,13 +1,13 @@
 # Contributing package classifications
 
-**Status: preview.** This contribution format is not yet connected to the production catalog. Maintainer approval is required; passing public validation does not imply acceptance or publication.
+Package proposals require maintainer approval before publication; passing validation does not imply acceptance.
 
 KVoidCat uses one main category, an optional subcategory and optional tags per base package. Consult [taxonomy.json](taxonomy.json) and the [contribution schema](contributions/schema.json).
 
 ## Submit a correction
 
-1. Check the [current catalog](https://kvoidcat.khame.dev/) and verify the exact package name.
-2. Fork this repository and add or edit `contributions/packages/<package>.json`. Use one file per package. Keep unrelated changes out of the pull request.
+1. Open a package in the [catalogue](https://kvoidcat.khame.dev/), choose **Suggest a correction**, fill in the category and reason, then continue on GitHub.
+2. GitHub prepares `contributions/packages/<package>.json`; sign in, commit to your fork and open a pull request, keeping unrelated changes out.
 3. Choose `override` for an existing repository package or `extra` for a package outside the configured repositories. For a subpackage that inherits a category, propose a correction to its base package instead.
 4. Explain the classification and provide reliable upstream or packaging evidence where possible.
 5. Open a pull request. The maintainer reviews the proposal. Do not expect immediate publication.
@@ -37,7 +37,7 @@ Do not submit secrets, personal information, executable code, changes to taxonom
 
 ## Validation and publication
 
-Public CI checks the file format, allowed paths and taxonomy using the base branch schema. The released catalog is only a preliminary inventory reference; unavailable or uncertain package membership is inconclusive, not proof of acceptance. The private development repository will perform authoritative repository, identity, conflict and classification checks before publication. Maintainer overrides take precedence. No PR is automatically merged or published.
+Public CI checks the file format, allowed paths and taxonomy using the base branch schema. The released catalog is only a preliminary inventory reference; unavailable or uncertain package membership is inconclusive, not proof of acceptance. The private development repository performs authoritative repository, identity, conflict and classification checks before publication. Maintainer overrides take precedence. No PR is automatically merged or published.
 
 Contributions to the catalog data are submitted under [LICENSE-DATA](LICENSE-DATA). Only submit information you have the right to contribute.
 
