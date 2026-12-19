@@ -136,3 +136,5 @@ This repository contains catalog data, reports, update history and the public co
 ## Contributions
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the preview contribution format. Production ingestion is not enabled yet.
+
+Developed with AI assistance for code, tests, and documentation. Maintained by Khame.
