@@ -2,7 +2,7 @@
 
 ## 2026-12-17
 
-New packages: 6
+New packages: 391
 
 - `eksctl` — system
 - `f3d` — graphics
@@ -10,6 +10,391 @@ New packages: 6
 - `libsubid` — subpackage of `shadow`
 - `libsubid-devel` — subpackage of `shadow`
 - `termaid` — graphics
+- `Bottles` — games/tools
+- `CRC-akira` — subpackage of `Community-Repositories-Collection`
+- `CRC-black-hole` — subpackage of `Community-Repositories-Collection`
+- `CRC-brgvos` — subpackage of `Community-Repositories-Collection`
+- `CRC-brgvos-testing` — subpackage of `Community-Repositories-Collection`
+- `CRC-cereus-core` — subpackage of `Community-Repositories-Collection`
+- `CRC-cereus-extra` — subpackage of `Community-Repositories-Collection`
+- `CRC-cosmic` — subpackage of `Community-Repositories-Collection`
+- `CRC-d77void` — subpackage of `Community-Repositories-Collection`
+- `CRC-dms` — subpackage of `Community-Repositories-Collection`
+- `CRC-dux` — subpackage of `Community-Repositories-Collection`
+- `CRC-hyprland` — subpackage of `Community-Repositories-Collection`
+- `CRC-jake` — subpackage of `Community-Repositories-Collection`
+- `CRC-lazy` — subpackage of `Community-Repositories-Collection`
+- `CRC-librewolf` — subpackage of `Community-Repositories-Collection`
+- `CRC-noid` — subpackage of `Community-Repositories-Collection`
+- `CRC-oco-testing` — subpackage of `Community-Repositories-Collection`
+- `CRC-odyssey` — subpackage of `Community-Repositories-Collection`
+- `CRC-sofijacom` — subpackage of `Community-Repositories-Collection`
+- `CRC-sonicde` — subpackage of `Community-Repositories-Collection`
+- `CRC-split` — subpackage of `Community-Repositories-Collection`
+- `CRC-voiders` — subpackage of `Community-Repositories-Collection`
+- `CRC-xlibre` — subpackage of `Community-Repositories-Collection`
+- `DankMaterialShell` — subpackage of `dux-shell`
+- `FreeTube` — network
+- `MoreWaita` — fonts-themes/icons
+- `OpenShell` — system
+- `Vish` — science-math
+- `adw-gtk3` — fonts-themes/themes
+- `angle-ladybird` — libraries
+- `aquamarine` — libraries
+- `aquamarine-devel` — subpackage of `aquamarine`
+- `better-sqlite3` — libraries
+- `blocaled` — system
+- `brave-browser-bin-qt5` — subpackage of `brave-browser-bin`
+- `brave-browser-bin-qt6` — subpackage of `brave-browser-bin`
+- `brave-origin-bin` — subpackage of `brave-browser-bin`
+- `brave-origin-bin-qt5` — subpackage of `brave-browser-bin`
+- `brave-origin-bin-qt6` — subpackage of `brave-browser-bin`
+- `brush-shell` — system
+- `bulletty` — network
+- `bun` — system/administration
+- `bun-bootstrap` — development
+- `caerus` — system/administration
+- `cc-switch` — development
+- `cliamp` — audio-video/players
+- `clitest` — development
+- `corekeyboard` — utilities
+- `cosign` — development
+- `cosmic-applets` — desktop-environments
+- `cosmic-applibrary` — desktop-environments
+- `cosmic-bg` — desktop-environments
+- `cosmic-comp` — desktop-environments/window-managers
+- `cosmic-edit` — utilities/editors
+- `cosmic-files` — utilities/file-managers
+- `cosmic-greeter` — desktop-environments
+- `cosmic-icons` — fonts-themes/icons
+- `cosmic-idle` — desktop-environments
+- `cosmic-initial-setup` — desktop-environments
+- `cosmic-launcher` — desktop-environments
+- `cosmic-monitor` — system
+- `cosmic-notifications` — desktop-environments
+- `cosmic-osd` — desktop-environments
+- `cosmic-osk` — desktop-environments
+- `cosmic-panel` — desktop-environments
+- `cosmic-player` — audio-video/players
+- `cosmic-randr` — libraries
+- `cosmic-screenshot` — utilities
+- `cosmic-session` — desktop-environments
+- `cosmic-settings` — desktop-environments
+- `cosmic-settings-daemon` — desktop-environments
+- `cosmic-sound-theme` — fonts-themes/themes
+- `cosmic-store` — desktop-environments
+- `cosmic-term` — utilities/terminals
+- `cosmic-tweaks` — desktop-environments
+- `cosmic-viewer` — graphics/viewers
+- `cosmic-wallpapers` — desktop-environments
+- `cosmic-workspaces-epoch` — utilities
+- `crush` — utilities
+- `dankcalendar` — subpackage of `dux-calendar`
+- `desktop-tui` — desktop-environments
+- `diskwatch` — development
+- `distrobox` — system/administration
+- `dragonfly-reverb` — audio-video
+- `dragonfly-reverb-clap` — subpackage of `dragonfly-reverb`
+- `dragonfly-reverb-doc` — subpackage of `dragonfly-reverb`
+- `dragonfly-reverb-lv2` — subpackage of `dragonfly-reverb`
+- `dragonfly-reverb-standalone` — subpackage of `dragonfly-reverb`
+- `dragonfly-reverb-vst` — subpackage of `dragonfly-reverb`
+- `dragonfly-reverb-vst3` — subpackage of `dragonfly-reverb`
+- `dux-calendar` — desktop-environments
+- `dux-files` — utilities/file-managers
+- `dux-gop` — utilities
+- `dux-greeter` — utilities
+- `dux-qml-common` — desktop-environments
+- `dux-search` — utilities
+- `dux-shell` — libraries
+- `easybashgui` — libraries
+- `edit` — system
+- `fast_float` — libraries
+- `faugus-launcher` — games/tools
+- `fcitx5-lotus` — utilities
+- `fcitx5-lotus-settings` — subpackage of `fcitx5-lotus`
+- `ffmpeg-ladybird` — libraries
+- `ffmpeg-ladybird-devel` — subpackage of `ffmpeg-ladybird`
+- `floorp-bin` — network
+- `fnt` — fonts-themes/fonts
+- `forgejo-runner` — development
+- `fresh` — utilities/editors
+- `ftxui` — documentation
+- `ftxui-devel` — subpackage of `ftxui`
+- `fvs2` — development/version-control
+- `gama` — science-math/gis
+- `gh-dash` — development
+- `ghgrab` — development
+- `glaze` — libraries
+- `glaze7` — libraries
+- `gofer` — development
+- `graphite-gtk-theme` — fonts-themes/themes
+- `graphite-gtk-theme-all` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-black` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-black-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-compact-all` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-dark` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-dark-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-light` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-light-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord-dark` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord-dark-compact` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord-light` — subpackage of `graphite-gtk-theme`
+- `graphite-gtk-theme-nord-light-compact` — subpackage of `graphite-gtk-theme`
+- `gum-panel` — subpackage of `panel`
+- `hister` — subpackage of `nogon`
+- `hyprcursor` — libraries
+- `hyprgraphics` — libraries
+- `hypridle` — utilities
+- `hyprland` — utilities
+- `hyprland-devel` — subpackage of `hyprland`
+- `hyprland-guiutils` — utilities
+- `hyprland-protocols` — libraries
+- `hyprland-qt-support` — libraries/gui-toolkits
+- `hyprlang` — libraries
+- `hyprlock` — utilities
+- `hyprmoncfg` — utilities
+- `hyprpaper` — desktop-environments
+- `hyprpolkitagent` — system/security
+- `hyprsunset` — utilities
+- `hyprsysteminfo` — utilities
+- `hyprtoolkit` — libraries
+- `hyprtoolkit-devel` — subpackage of `hyprtoolkit`
+- `hyprutils-devel` — subpackage of `hyprutils`
+- `hyprwire` — libraries
+- `hyprwire-devel` — subpackage of `hyprwire`
+- `iruka-xbps` — system/administration
+- `kando` — desktop-environments
+- `ladybird` — network/browsers
+- `lazymake` — development
+- `lazyrsync` — network
+- `lgogdownloader` — network
+- `libavcodec-ladybird` — subpackage of `ffmpeg-ladybird`
+- `libavutil-ladybird` — subpackage of `ffmpeg-ladybird`
+- `libcprime` — libraries
+- `libkrun` — libraries
+- `libkrun-devel` — subpackage of `libkrun`
+- `libkrunfw` — libraries
+- `librewolf-bin` — network/browsers
+- `libspng` — libraries
+- `libswresample-ladybird` — subpackage of `ffmpeg-ladybird`
+- `linuxcommandlibrary-desktop` — subpackage of `linuxcommandlibrary`
+- `llama.cpp` — system
+- `llmfit` — science-math
+- `logseq` — utilities/editors
+- `luciole` — utilities/file-managers
+- `lunasvg` — libraries
+- `lunasvg-devel` — subpackage of `lunasvg`
+- `ly` — utilities
+- `menu-themes` — fonts-themes/themes
+- `mesa-amber` — libraries/multimedia
+- `msedit` — subpackage of `edit`
+- `nano-syntax-highlighting` — system
+- `noctalia` — libraries
+- `notesnook` — office
+- `nvchecker` — utilities
+- `nwg-clipman` — utilities
+- `nwg-displays` — utilities
+- `nwg-dock` — desktop-environments
+- `nwg-dock-hyprland` — utilities
+- `nwg-drawer` — desktop-environments
+- `nwg-hello` — desktop-environments
+- `nwg-icon-picker` — desktop-environments
+- `nwg-menu` — desktop-environments
+- `nwg-panel` — desktop-environments
+- `nwg-readme-browser` — desktop-environments
+- `nwg-shell` — desktop-environments
+- `nwg-shell-config` — desktop-environments
+- `nwg-shell-wallpapers` — desktop-environments
+- `odin2-clap` — subpackage of `odin2`
+- `odin2-common` — subpackage of `odin2`
+- `odin2-lv2` — subpackage of `odin2`
+- `odin2-standalone` — subpackage of `odin2`
+- `odin2-vst3` — subpackage of `odin2`
+- `open-code-review` — development
+- `opencode` — development
+- `opencode2-desktop` — subpackage of `opencode2`
+- `patchance` — audio-video
+- `pi` — science-math/math
+- `pop-fonts` — fonts-themes/fonts
+- `pop-icons` — fonts-themes/icons
+- `pop-launcher` — utilities
+- `pop-sounds-theme` — fonts-themes/themes
+- `python3-PyGithub` — libraries
+- `python3-anysqlite` — libraries
+- `python3-fakeredis` — libraries
+- `python3-geographiclib` — libraries
+- `python3-geopy` — libraries
+- `python3-hishel` — libraries
+- `python3-inline-snapshot` — libraries
+- `python3-linkify-it-py` — libraries
+- `python3-patool` — libraries
+- `python3-structlog` — libraries
+- `python3-uc-micro-py` — libraries
+- `quickemu` — utilities
+- `radicle` — development
+- `raysession` — audio-video
+- `river-compositor` — utilities
+- `rustdesk` — network
+- `sdkmanager` — development
+- `semaphore` — network/monitoring
+- `sfizz-cli` — subpackage of `sfizz-git`
+- `sfizz-lib` — subpackage of `sfizz-git`
+- `sfizz-lv2` — subpackage of `sfizz-git`
+- `sfizz-vst3` — subpackage of `sfizz-git`
+- `shattered-pixel-dungeon` — games
+- `simdjson` — libraries
+- `simdjson-devel` — subpackage of `simdjson`
+- `simdutf` — libraries
+- `simdutf-devel` — subpackage of `simdutf`
+- `simple-sound-theme` — fonts-themes/themes
+- `simplex-chat-desktop` — subpackage of `simplex-chat`
+- `skia-ladybird` — libraries
+- `skia-ladybird-devel` — subpackage of `skia-ladybird`
+- `surge-xt` — audio-video
+- `surge-xt-clap` — subpackage of `surge-xt`
+- `surge-xt-common` — subpackage of `surge-xt`
+- `surge-xt-lv2` — subpackage of `surge-xt`
+- `surge-xt-standalone` — subpackage of `surge-xt`
+- `surge-xt-vst3` — subpackage of `surge-xt`
+- `syswatch` — development
+- `tdf` — development/debuggers
+- `tiki` — network
+- `tuios` — system
+- `typobuster` — office
+- `umu-launcher` — games/tools
+- `vbm` — system/administration
+- `vibepanel` — development/debuggers
+- `vkbasalt-cli` — libraries
+- `vote` — system/administration
+- `vtm` — system
+- `wails` — development
+- `wuffs` — libraries
+- `xdg-desktop-portal-cosmic` — desktop-environments
+- `xdg-desktop-portal-hyprland` — desktop-environments
+- `xlibre` — desktop-environments
+- `xlibre-minimal` — desktop-environments
+- `xlibre-xf86-input-elographics` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-evdev` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-evdev-devel` — subpackage of `xlibre-xf86-input-evdev`
+- `xlibre-xf86-input-joystick` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-joystick-devel` — subpackage of `xlibre-xf86-input-joystick`
+- `xlibre-xf86-input-libinput` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-libinput-devel` — subpackage of `xlibre-xf86-input-libinput`
+- `xlibre-xf86-input-synaptics` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-synaptics-devel` — subpackage of `xlibre-xf86-input-synaptics`
+- `xlibre-xf86-input-vmmouse` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-void` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-wacom` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-input-wacom-devel` — subpackage of `xlibre-xf86-input-wacom`
+- `xlibre-xf86-video-amdgpu` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-ati` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-dummy` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-intel` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-mga` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-nv` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-qxl` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-vesa` — kernel-drivers-firmware/drivers
+- `xlibre-xf86-video-vmware` — kernel-drivers-firmware/drivers
+- `xlibre-xserver-common` — subpackage of `xlibre-xserver`
+- `xlibre-xserver-devel` — subpackage of `xlibre-xserver`
+- `xlibre-xserver-xephyr` — subpackage of `xlibre-xserver`
+- `xlibre-xserver-xnest` — subpackage of `xlibre-xserver`
+- `xlibre-xserver-xvfb` — subpackage of `xlibre-xserver`
+- `zig-0.17` — development
+- `zmij` — libraries
+- `BoxBuddy` — unresolved
+- `Community-Repositories-Collection` — unresolved
+- `Favnyr` — unresolved
+- `NuvioDesktop` — unresolved
+- `SysMan` — unresolved
+- `Sysentra` — unresolved
+- `Trilium` — unresolved
+- `android-sdk` — unresolved
+- `brave-browser-bin` — unresolved
+- `brow6el` — unresolved
+- `candy-icons-git` — unresolved
+- `cosmic-desktop-full` — unresolved
+- `cosmic-desktop-minimal` — unresolved
+- `cwal` — unresolved
+- `dashy` — unresolved
+- `default-cursors` — unresolved
+- `drako` — unresolved
+- `flyline` — unresolved
+- `gh-lazy` — unresolved
+- `gradle9` — unresolved
+- `helium-browser-bin` — unresolved
+- `hyprdynamicmonitors` — unresolved
+- `kairo` — unresolved
+- `kernwatch` — unresolved
+- `lemonade-server` — unresolved
+- `linuxcommandlibrary` — unresolved
+- `lshwtui` — unresolved
+- `lycan` — unresolved
+- `morgenwm` — unresolved
+- `nebula-gtk` — unresolved
+- `nightcap` — unresolved
+- `nogon` — unresolved
+- `nyala` — unresolved
+- `oco-removed-packages` — unresolved
+- `odin2` — unresolved
+- `omniroute` — unresolved
+- `opencode2` — unresolved
+- `panel` — unresolved
+- `pinguintv-installer-git` — unresolved
+- `proxelar` — unresolved
+- `qrunsvmgr` — unresolved
+- `quickbox-gtk4` — unresolved
+- `quickbox-qt` — unresolved
+- `quickosdl` — unresolved
+- `quickshell+` — unresolved
+- `rebos` — unresolved
+- `rgc` — unresolved
+- `runkit` — unresolved
+- `seamonkey-bin` — unresolved
+- `sfizz-git` — unresolved
+- `simplex-chat` — unresolved
+- `surfer-cli` — unresolved
+- `surfer-server` — unresolved
+- `svi` — unresolved
+- `svlog` — unresolved
+- `tls-client` — unresolved
+- `tufw` — unresolved
+- `tuisic` — unresolved
+- `undelete-btrfs` — unresolved
+- `vm-curator` — unresolved
+- `void-hardwaremanager-git` — unresolved
+- `void-live-creator-git` — unresolved
+- `void-software-store` — unresolved
+- `void-software-store-git` — unresolved
+- `void-src-builder-git` — unresolved
+- `void-user-manager-git` — unresolved
+- `waterfox-bin` — unresolved
+- `xdg-desktop-portal-noctalia` — unresolved
+- `xlibre-apps` — unresolved
+- `xlibre-input-drivers` — unresolved
+- `xlibre-util-macros` — unresolved
+- `xlibre-video-drivers` — unresolved
+- `xlibre-xf86-video-cirrus` — unresolved
+- `xlibre-xf86-video-fbdev` — unresolved
+- `xlibre-xf86-video-i128` — unresolved
+- `xlibre-xf86-video-i740` — unresolved
+- `xlibre-xf86-video-mach64` — unresolved
+- `xlibre-xf86-video-nouveau` — unresolved
+- `xlibre-xf86-video-openchrome` — unresolved
+- `xlibre-xf86-video-r128` — unresolved
+- `xlibre-xf86-video-s3virge` — unresolved
+- `xlibre-xf86-video-sisusb` — unresolved
+- `xlibre-xf86-video-voodoo` — unresolved
+- `xlibre-xorgproto` — unresolved
+- `xlibre-xserver` — unresolved
+- `xut` — unresolved
+- `xxtools-git` — unresolved
+- `zalos` — unresolved
+- `zen-browser-bin` — unresolved
 
 ## 2026-12-16
 
