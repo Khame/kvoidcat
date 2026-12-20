@@ -10,7 +10,7 @@ New packages: 7
 - `kissfft-32bit` — libraries
 - `kissfft-dbg` — libraries
 - `kissfft-devel-32bit` — libraries
-- `kirigami-app-components-dbg` — unresolved
+- `kirigami-app-components-dbg` — libraries/gui-toolkits
 
 ## 2026-12-17
 
