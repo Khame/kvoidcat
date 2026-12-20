@@ -109,7 +109,9 @@
               "recording",
               "production",
               "streaming",
-              "converters"
+              "converters",
+              "audio-servers",
+              "disc-burning"
             ]
           }
         }
@@ -158,7 +160,9 @@
             "enum": [
               "learning",
               "teaching",
-              "reference"
+              "reference",
+              "typing",
+              "flashcards"
             ]
           }
         }
@@ -274,7 +278,9 @@
               "presentations",
               "pdf",
               "finance",
-              "calendar"
+              "calendar",
+              "notes",
+              "e-books"
             ]
           }
         }
@@ -301,7 +307,8 @@
               "astronomy",
               "biology",
               "gis",
-              "cad"
+              "cad",
+              "electronics"
             ]
           }
         }
@@ -328,7 +335,9 @@
               "virtualization",
               "boot",
               "filesystems",
-              "backup"
+              "backup",
+              "containers",
+              "power-management"
             ]
           }
         }
@@ -355,7 +364,11 @@
               "archivers",
               "accessibility",
               "text-tools",
-              "disk-utils"
+              "disk-utils",
+              "launchers",
+              "screenshots",
+              "system-info",
+              "calculators"
             ]
           }
         }
@@ -377,7 +390,9 @@
           "sub": {
             "enum": [
               "sdr",
-              "logging"
+              "logging",
+              "digital-modes",
+              "rig-control"
             ]
           }
         }
@@ -401,7 +416,11 @@
               "gui-toolkits",
               "multimedia",
               "networking",
-              "system"
+              "system",
+              "compression",
+              "crypto",
+              "databases",
+              "graphics"
             ]
           }
         }
@@ -449,7 +468,10 @@
             "enum": [
               "environments",
               "window-managers",
-              "compositors"
+              "compositors",
+              "display-managers",
+              "panels",
+              "screen-lockers"
             ]
           }
         }
