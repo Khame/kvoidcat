@@ -1,5 +1,17 @@
 # New packages
 
+## 2026-12-20
+
+New packages: 7
+
+- `dragon-media-backend-32bit` — libraries
+- `dragon-media-backend-dbg` — libraries
+- `dragon-media-backend-devel-32bit` — libraries
+- `kissfft-32bit` — libraries
+- `kissfft-dbg` — libraries
+- `kissfft-devel-32bit` — libraries
+- `kirigami-app-components-dbg` — unresolved
+
 ## 2026-12-17
 
 New packages: 391
