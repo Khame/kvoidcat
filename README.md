@@ -21,7 +21,9 @@ Audio & Video: music, video and streaming
 ├── recording
 ├── production
 ├── streaming
-└── converters
+├── converters
+├── audio-servers
+└── disc-burning
 
 Development: programming, compilers and build tools
 ├── ides
@@ -34,7 +36,9 @@ Development: programming, compilers and build tools
 Education: learning, teaching and reference
 ├── learning
 ├── teaching
-└── reference
+├── reference
+├── typing
+└── flashcards
 
 Games: genres, emulators, engines, launchers and tools
 ├── action
@@ -78,7 +82,9 @@ Office: documents, PDF, finance and calendar
 ├── presentations
 ├── pdf
 ├── finance
-└── calendar
+├── calendar
+├── notes
+└── e-books
 
 Science & Math: math, science, GIS and CAD
 ├── math
@@ -87,7 +93,8 @@ Science & Math: math, science, GIS and CAD
 ├── astronomy
 ├── biology
 ├── gis
-└── cad
+├── cad
+└── electronics
 
 System: settings, security, boot and backup
 ├── settings
@@ -96,7 +103,9 @@ System: settings, security, boot and backup
 ├── virtualization
 ├── boot
 ├── filesystems
-└── backup
+├── backup
+├── containers
+└── power-management
 
 Utilities: editors, terminals, file and disk tools
 ├── editors
@@ -105,17 +114,27 @@ Utilities: editors, terminals, file and disk tools
 ├── archivers
 ├── accessibility
 ├── text-tools
-└── disk-utils
+├── disk-utils
+├── launchers
+├── screenshots
+├── system-info
+└── calculators
 
 Ham Radio: SDR and radio logging
 ├── sdr
-└── logging
+├── logging
+├── digital-modes
+└── rig-control
 
 Libraries: GUI toolkits and shared libraries
 ├── gui-toolkits
 ├── multimedia
 ├── networking
-└── system
+├── system
+├── compression
+├── crypto
+├── databases
+└── graphics
 
 Servers & Databases: databases, web and mail servers
 ├── databases
@@ -127,7 +146,10 @@ Servers & Databases: databases, web and mail servers
 Desktop Environments & WMs: desktops, window managers and compositors
 ├── environments
 ├── window-managers
-└── compositors
+├── compositors
+├── display-managers
+├── panels
+└── screen-lockers
 
 Fonts & Themes: fonts, icons, themes and cursors
 ├── fonts
