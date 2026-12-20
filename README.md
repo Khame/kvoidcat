@@ -36,9 +36,21 @@ Education: learning, teaching and reference
 ├── teaching
 └── reference
 
-Games: emulators, engines and game tools
+Games: genres, emulators, engines, launchers and tools
+├── action
+├── adventure
+├── rpg
+├── strategy
+├── puzzle
+├── arcade
+├── board
+├── card
+├── shooters
+├── simulation
+├── sports
 ├── emulators
 ├── engines
+├── launchers
 └── tools
 
 Graphics: image editors, 3D and design
