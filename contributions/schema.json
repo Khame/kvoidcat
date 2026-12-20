@@ -179,8 +179,20 @@
         "properties": {
           "sub": {
             "enum": [
+              "action",
+              "adventure",
+              "rpg",
+              "strategy",
+              "puzzle",
+              "arcade",
+              "board",
+              "card",
+              "shooters",
+              "simulation",
+              "sports",
               "emulators",
               "engines",
+              "launchers",
               "tools"
             ]
           }

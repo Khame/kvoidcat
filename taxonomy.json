@@ -18,7 +18,7 @@
     {"id": "audio-video", "name": "Audio & Video", "subs": ["players", "editors", "recording", "production", "streaming", "converters"]},
     {"id": "development", "name": "Development", "subs": ["ides", "compilers", "build-tools", "debuggers", "version-control", "testing"]},
     {"id": "education", "name": "Education", "subs": ["learning", "teaching", "reference"]},
-    {"id": "games", "name": "Games", "subs": ["emulators", "engines", "tools"]},
+    {"id": "games", "name": "Games", "subs": ["action", "adventure", "rpg", "strategy", "puzzle", "arcade", "board", "card", "shooters", "simulation", "sports", "emulators", "engines", "launchers", "tools"]},
     {"id": "graphics", "name": "Graphics", "subs": ["image-editors", "viewers", "vector", "3d", "photography", "scanning"]},
     {"id": "network", "name": "Network", "subs": ["browsers", "mail", "chat", "file-sharing", "torrent", "vpn", "remote-access", "monitoring", "download"]},
     {"id": "office", "name": "Office", "subs": ["word-processing", "spreadsheets", "presentations", "pdf", "finance", "calendar"]},
