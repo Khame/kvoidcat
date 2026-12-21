@@ -34,23 +34,23 @@ New packages: 47
 - `qlcplus-data` — subpackage of `QLC+`
 - `qlcplus4-dbg` — subpackage of `qlcplus4`
 - `tzupdate-dbg` — subpackage of `tzupdate`
-- `grafana-datasource-azure-monitor` — unresolved
-- `grafana-datasource-cloudmonitoring` — unresolved
-- `grafana-datasource-cloudwatch` — unresolved
-- `grafana-datasource-elasticsearch` — unresolved
+- `grafana-datasource-azure-monitor` — network/monitoring
+- `grafana-datasource-cloudmonitoring` — network/monitoring
+- `grafana-datasource-cloudwatch` — network/monitoring
+- `grafana-datasource-elasticsearch` — network/monitoring
 - `grafana-datasource-influxdb` — network
-- `grafana-datasource-jaeger` — unresolved
-- `grafana-datasource-loki` — unresolved
-- `grafana-datasource-mssql` — unresolved
+- `grafana-datasource-jaeger` — network/monitoring
+- `grafana-datasource-loki` — network/monitoring
+- `grafana-datasource-mssql` — network/monitoring
 - `grafana-datasource-mysql` — network
-- `grafana-datasource-opentsdb` — unresolved
+- `grafana-datasource-opentsdb` — network/monitoring
 - `grafana-datasource-postgresql` — network
 - `grafana-datasource-prometheus` — network
-- `grafana-datasource-pyroscope` — unresolved
-- `grafana-datasource-tempo` — unresolved
-- `grafana-datasource-zipkin` — unresolved
-- `grafana-panel-canvas` — unresolved
-- `qlcplus4` — unresolved
+- `grafana-datasource-pyroscope` — network/monitoring
+- `grafana-datasource-tempo` — network/monitoring
+- `grafana-datasource-zipkin` — network/monitoring
+- `grafana-panel-canvas` — network/monitoring
+- `qlcplus4` — audio-video
 
 ## 2026-12-20
 
