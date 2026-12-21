@@ -1,5 +1,57 @@
 # New packages
 
+## 2026-12-21
+
+New packages: 47
+
+- `dragon-media-backend` — libraries
+- `dragon-media-backend-devel` — subpackage of `dragon-media-backend`
+- `grafana-datasource-azure-monitor-dbg` — subpackage of `grafana-datasource-azure-monitor`
+- `grafana-datasource-cloudmonitoring-dbg` — subpackage of `grafana-datasource-cloudmonitoring`
+- `grafana-datasource-cloudwatch-dbg` — subpackage of `grafana-datasource-cloudwatch`
+- `grafana-datasource-elasticsearch-dbg` — subpackage of `grafana-datasource-elasticsearch`
+- `grafana-datasource-influxdb-dbg` — subpackage of `grafana-datasource-influxdb`
+- `grafana-datasource-jaeger-dbg` — subpackage of `grafana-datasource-jaeger`
+- `grafana-datasource-loki-dbg` — subpackage of `grafana-datasource-loki`
+- `grafana-datasource-mssql-dbg` — subpackage of `grafana-datasource-mssql`
+- `grafana-datasource-mysql-dbg` — subpackage of `grafana-datasource-mysql`
+- `grafana-datasource-opentsdb-dbg` — subpackage of `grafana-datasource-opentsdb`
+- `grafana-datasource-postgresql-dbg` — subpackage of `grafana-datasource-postgresql`
+- `grafana-datasource-prometheus-dbg` — subpackage of `grafana-datasource-prometheus`
+- `grafana-datasource-pyroscope-dbg` — subpackage of `grafana-datasource-pyroscope`
+- `grafana-datasource-tempo-dbg` — subpackage of `grafana-datasource-tempo`
+- `grafana-datasource-zipkin-dbg` — subpackage of `grafana-datasource-zipkin`
+- `herdr` — system
+- `kirigami-app-components` — libraries/gui-toolkits
+- `kirigami-app-components-32bit` — subpackage of `kirigami-app-components`
+- `kirigami-app-components-devel` — subpackage of `kirigami-app-components`
+- `kirigami-app-components-devel-32bit` — subpackage of `kirigami-app-components`
+- `kissfft` — science-math/math
+- `kissfft-devel` — subpackage of `kissfft`
+- `libgit2-2.0` — libraries
+- `libgit2-2.0-dbg` — subpackage of `libgit2-2.0`
+- `libgit2-2.0-devel` — subpackage of `libgit2-2.0`
+- `qlcplus-data` — subpackage of `QLC+`
+- `qlcplus4-dbg` — subpackage of `qlcplus4`
+- `tzupdate-dbg` — subpackage of `tzupdate`
+- `grafana-datasource-azure-monitor` — unresolved
+- `grafana-datasource-cloudmonitoring` — unresolved
+- `grafana-datasource-cloudwatch` — unresolved
+- `grafana-datasource-elasticsearch` — unresolved
+- `grafana-datasource-influxdb` — unresolved
+- `grafana-datasource-jaeger` — unresolved
+- `grafana-datasource-loki` — unresolved
+- `grafana-datasource-mssql` — unresolved
+- `grafana-datasource-mysql` — unresolved
+- `grafana-datasource-opentsdb` — unresolved
+- `grafana-datasource-postgresql` — unresolved
+- `grafana-datasource-prometheus` — unresolved
+- `grafana-datasource-pyroscope` — unresolved
+- `grafana-datasource-tempo` — unresolved
+- `grafana-datasource-zipkin` — unresolved
+- `grafana-panel-canvas` — unresolved
+- `qlcplus4` — unresolved
+
 ## 2026-12-20
 
 New packages: 7
