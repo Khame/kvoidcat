@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "package": "grafana",
+  "kind": "override",
+  "cat": "network",
+  "sub": "monitoring",
+  "reason": "Bo tak"
+}
