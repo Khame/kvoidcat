@@ -1,5 +1,18 @@
 # New packages
 
+## 2026-12-22
+
+New packages: 8
+
+- `helium-browser-bin-hyphen` — subpackage of `helium-browser-bin`
+- `helium-browser-bin-i18n` — subpackage of `helium-browser-bin`
+- `helium-browser-bin-qt5` — subpackage of `helium-browser-bin`
+- `helium-browser-bin-qt6` — subpackage of `helium-browser-bin`
+- `linux7.4` — kernel-drivers-firmware/kernel
+- `linux7.4-dbg` — subpackage of `linux7.4`
+- `linux7.4-headers` — subpackage of `linux7.4`
+- `rust-wasm-toolchain-bin` — other
+
 ## 2026-12-21
 
 New packages: 47
