@@ -1,5 +1,14 @@
 # New packages
 
+## 2026-12-24
+
+New packages: 4
+
+- `arianna` — network
+- `arianna-dbg` — subpackage of `arianna`
+- `typescript` — development
+- `typescript-dbg` — subpackage of `typescript`
+
 ## 2026-12-22
 
 New packages: 8
