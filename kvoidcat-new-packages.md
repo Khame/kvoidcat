@@ -1,5 +1,11 @@
 # New packages
 
+## 2026-12-26
+
+New packages: 1
+
+- `pnpm12` — system/administration
+
 ## 2026-12-24
 
 New packages: 4
