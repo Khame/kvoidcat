@@ -2,10 +2,134 @@
 
 ## 2026-12-27
 
-New packages: 2
+New packages: 126
 
 - `sniffnet` — network
 - `pass-cli` — unresolved
+- `abaddon` — network/chat
+- `adw-gtk-theme` — fonts-themes/themes
+- `adwsteamgtk` — games
+- `ani-cli` — audio-video
+- `ayugram-desktop` — network
+- `bibata-cursor-theme` — utilities
+- `bookokrat` — utilities/text-tools
+- `calamares` — utilities
+- `cassette` — audio-video
+- `cclip` — desktop-environments
+- `cressida-devel` — subpackage of `cressida`
+- `cronboard` — system/settings
+- `curl-ladybird-devel` — subpackage of `curl-ladybird`
+- `dnsglobe` — servers-databases/dns
+- `equibop` — network
+- `font-jetbrains-mono` — fonts-themes/fonts
+- `fsel` — development
+- `gdbuspp` — libraries
+- `guile-avahi` — libraries
+- `guile-bytestructures` — libraries
+- `guile-gcrypt` — libraries
+- `guile-lib` — libraries
+- `guile-lzlib` — libraries
+- `guile-semver` — libraries
+- `guile-sqlite3` — libraries
+- `guile-ssh` — libraries
+- `guile-zlib` — libraries
+- `guile-zstd` — libraries
+- `guix` — system/administration
+- `hyprcursor-devel` — subpackage of `hyprcursor`
+- `hyprland-qtutils` — libraries/gui-toolkits
+- `hyprlang-devel` — subpackage of `hyprlang`
+- `hyprlauncher` — desktop-environments
+- `hyprpwcenter` — audio-video
+- `hyprshade` — utilities
+- `hyprshot` — utilities
+- `hyprshutdown` — desktop-environments
+- `hyprviz` — desktop-environments
+- `linux-cachyos-headers` — subpackage of `linux-cachyos`
+- `linux-cachyos-v2` — subpackage of `linux-cachyos`
+- `linux-cachyos-v2-headers` — subpackage of `linux-cachyos`
+- `linux-cachyos-v3` — subpackage of `linux-cachyos`
+- `linux-cachyos-v3-headers` — subpackage of `linux-cachyos`
+- `linux-cachyos-v4` — subpackage of `linux-cachyos`
+- `linux-cachyos-v4-headers` — subpackage of `linux-cachyos`
+- `linux-cachyos-znver4` — subpackage of `linux-cachyos`
+- `linux-cachyos-znver4-headers` — subpackage of `linux-cachyos`
+- `linux-cachyos-znver5` — subpackage of `linux-cachyos`
+- `linux-cachyos-znver5-headers` — subpackage of `linux-cachyos`
+- `linux-zen` — kernel-drivers-firmware/kernel
+- `linux-zen-headers` — subpackage of `linux-zen`
+- `livediff` — utilities/text-tools
+- `luciole-git` — subpackage of `luciole`
+- `matcha-client` — network/mail
+- `mimalloc-ladybird-devel` — subpackage of `mimalloc-ladybird`
+- `mindustry` — games
+- `mindustry-server` — subpackage of `mindustry`
+- `noctalia-greeter` — utilities
+- `obs-build` — development
+- `openvpn3` — network
+- `palemoon` — network
+- `plank-reloaded` — desktop-environments
+- `plank-reloaded-devel` — subpackage of `plank-reloaded`
+- `portprotonqt` — games
+- `protobuf-go` — development
+- `proton-vpn-cli` — libraries
+- `proton-vpn-gtk-app` — network
+- `proton-vpn-qt-app` — development/debuggers
+- `python3-cron-descriptor` — libraries
+- `python3-croniter` — libraries
+- `python3-crontab` — libraries
+- `python3-fortune` — games
+- `python3-proton-core` — libraries
+- `python3-proton-keyring-linux` — libraries
+- `python3-proton-vpn-api-core` — libraries
+- `python3-proton-vpn-local-agent` — system/security
+- `python3-pyciede2000` — libraries
+- `python3-pytest-textual-snapshot` — development/testing
+- `python3-soundcard` — libraries/multimedia
+- `python3-soundfile` — audio-video
+- `python3-syrupy` — libraries
+- `python3-telegram_bot` — libraries
+- `python3-telegram_send` — network/chat
+- `python3-textual-autocomplete` — libraries
+- `rewaita` — utilities
+- `sabiql` — servers-databases/databases
+- `simulide` — development
+- `sunsetr` — utilities
+- `svc` — system
+- `throne` — network
+- `tlottie` — libraries/gui-toolkits
+- `tsukimi` — audio-video
+- `umbriel` — desktop-environments/compositors
+- `vesktop` — network
+- `vinyl-player` — audio-video
+- `witr` — system
+- `xdg-desktop-portal-umbriel` — system
+- `zen-browser` — network
+- `zerotier-one` — network
+- `PineconeMC` — unresolved
+- `askr` — unresolved
+- `better-adb-sync` — unresolved
+- `cressida` — unresolved
+- `curl-ladybird` — unresolved
+- `endcord` — unresolved
+- `essh` — unresolved
+- `freesmlauncher` — unresolved
+- `lavat` — unresolved
+- `limine-void-hooks` — unresolved
+- `linux-cachyos` — unresolved
+- `logbookd` — unresolved
+- `lufus` — unresolved
+- `manga-tui` — unresolved
+- `mimalloc-ladybird` — unresolved
+- `monique` — unresolved
+- `netwatch` — unresolved
+- `nls` — unresolved
+- `proton-vpn-daemon` — unresolved
+- `qt6ct-kde` — unresolved
+- `spicetify-cli` — unresolved
+- `tg-ws-proxy-rs` — unresolved
+- `tide-island` — unresolved
+- `yatto` — unresolved
+- `ytsub` — unresolved
 
 ## 2026-12-26
 
