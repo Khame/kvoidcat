@@ -1,5 +1,12 @@
 # New packages
 
+## 2026-12-27
+
+New packages: 2
+
+- `sniffnet` — network
+- `pass-cli` — unresolved
+
 ## 2026-12-26
 
 New packages: 1
