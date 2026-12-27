@@ -2,7 +2,7 @@
 
 ## 2026-12-27
 
-New packages: 126
+New packages: 127
 
 - `sniffnet` — network
 - `pass-cli` — unresolved
@@ -130,6 +130,7 @@ New packages: 126
 - `tide-island` — unresolved
 - `yatto` — unresolved
 - `ytsub` — unresolved
+- `openmouse-desktop` — other
 
 ## 2026-12-26
 
