@@ -25,8 +25,9 @@ sources.
 
 KVoidCat derives category labels from the package repositories listed in
 `SOURCES.md`. The labels are short factual metadata, such as Debian's
-`Section` field, Gentoo's category or FreeBSD's `CATEGORIES` list. KVoidCat
-does not redistribute source code, patches, build scripts or package
+`Section` field, Gentoo's category or FreeBSD's `CATEGORIES` list. Homepage
+and short description fields are read only to corroborate package identity.
+KVoidCat does not redistribute source code, patches, build scripts or package
 contents.
 
 ## Package repository inventories
@@ -41,10 +42,14 @@ The catalogue reads package inventories from the repositories configured in
   owner-maintained binary repository and not an official Void Linux
   repository. The repository files are MIT licensed; package metadata remains
   under each package's license.
-- oSoWoSo VUR at `https://github.com/oSoWoSo/VUR`, a community template
-  collection distributed under its `COPYING` license (BSD-2-Clause-style).
-  Template presence is recorded as `template` availability and does not prove
-  a published or accessible binary package.
+- oSoWoSo OCO binaries at `https://repo.osowoso.org/x86_64/`, a community
+  binary repository, not an official Void Linux repository. Package metadata
+  remains under each package's license.
+- oSoWoSo OCO templates at `https://github.com/oSoWoSo/oco` (Codeberg mirror
+  `https://codeberg.org/oSoWoSo/oco`), a community template collection
+  distributed under its `LICENSE` (BSD-2-Clause-style). Template presence is
+  recorded as `template` availability and does not prove a published or
+  accessible binary package.
 - Awesome Void Linux at
   `https://github.com/oSoWoSo/awesome-void-linux` (website
   `https://void.osowoso.org/`), a curated discovery index distributed under
@@ -70,6 +75,24 @@ aggregate data (e.g. CC0)".
 KVoidCat relies on that statement for the packages whose category came
 from Repology. The categories themselves originate in the source
 repositories listed in `SOURCES.md`.
+
+## AppStream
+
+Some category labels come from AppStream catalog metadata: Debian DEP-11
+components (main, contrib and non-free), Ubuntu DEP-11 components (main,
+universe and multiverse), the openSUSE Tumbleweed appdata catalog and the
+Flathub AppStream catalog. AppStream is distributed under LGPL-2.1-or-later;
+component metadata is supplied by upstream projects under their own licenses.
+KVoidCat reads component identifiers, names, package names, homepage URLs and
+category names only.
+
+## Upstream project summaries
+
+For packages still unclassified after repository metadata and local rules,
+KVoidCat may read the first prose paragraph of a project README from a
+supported code host (GitHub, GitLab or Codeberg) to apply the same local
+rules. README text remains under each project's license, is cached only under
+`.cache/kvoidcat/` and is not redistributed in the catalogue or web export.
 
 ## Web export
 

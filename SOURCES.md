@@ -30,28 +30,30 @@ reference.
 | `void-multilib-nonfree` | `official` | [Void Linux multilib nonfree](https://repo-default.voidlinux.org/current/multilib/nonfree/x86_64-repodata) | Official Void Linux multilib nonfree repository. Same fields and terms as `void-current`. |
 | `void-debug` | `official` | [Void Linux debug](https://repo-default.voidlinux.org/current/debug/x86_64-repodata) | Official Void Linux debug repository. Same fields and terms as `void-current`. Debug packages are separate binary packages, not additional applications. |
 | `khame` | `owner` | [Khame XBPS repository](https://khame.github.io/void-packages/) | Owner-maintained binary repository, not official Void Linux. The repository files are MIT licensed; package metadata remains under each package's license. Repodata supplies names, versions, `sourcepkg`, `short_desc` and `homepage`. |
-| `vur` | `community` | [oSoWoSo VUR](https://github.com/oSoWoSo/VUR) | Community source-template collection, not a binary repository. The repository `COPYING` is BSD-2-Clause-style. Only `pkgname`, `version`, `revision`, `short_desc`, `homepage` and subpackage names are read. Template presence is recorded as `template` and never proves a published or accessible binary. |
+| `oco-binary` | `community` | [oSoWoSo OCO repository](https://repo.osowoso.org/x86_64/) | Community binary repository, not official Void Linux. Repodata supplies names, versions, `sourcepkg`, `short_desc` and `homepage`. Package metadata remains under each package's license. |
+| `oco` | `community` | [oSoWoSo OCO](https://github.com/oSoWoSo/oco) (Codeberg mirror: [oSoWoSo/oco](https://codeberg.org/oSoWoSo/oco)) | Community source-template collection, not a binary repository. The repository `LICENSE` is BSD-2-Clause-style. Only `pkgname`, `version`, `revision`, `short_desc`, `homepage` and subpackage names are read. Template presence is recorded as `template` and never proves a published or accessible binary. |
 | `awesome-void-linux` | `discovery` | [Awesome Void Linux](https://github.com/oSoWoSo/awesome-void-linux) | Curated markdown discovery index, not a package repository. Repository content is GPL-3.0; only entry names, URLs, short descriptions, section headings and source filenames are extracted into the optional top-level `discovery` list. Entries never enter package counts or official snapshots and are linked to a package only by matching homepage URL. |
 
 The official Void repositories remain the authoritative official binary
-inventory. Khame, VUR and Awesome Void Linux entries are kept distinct by role
+inventory. Khame, OCO and Awesome Void Linux entries are kept distinct by role
 and availability. See `docs/kvoidcat-awesome-discovery.md`.
 
 ## Third-party sources
 
 | Source ID | Used for | Upstream | Terms |
 | --- | --- | --- | --- |
-| `appstream` | Category names | [AppStream](https://github.com/ximion/appstream) | AppStream is distributed under LGPL-2.1-or-later. Metadata is supplied by upstream projects under their own licenses. Only category names are used. |
+| `appstream` | Category names | [AppStream](https://github.com/ximion/appstream), Debian DEP-11 main, contrib and non-free (`deb.debian.org/debian/dists/stable/*/dep11/Components-amd64.yml.gz`), Ubuntu DEP-11 main, universe and multiverse (`archive.ubuntu.com/ubuntu/dists/noble/*/dep11/Components-amd64.yml.gz`), openSUSE Tumbleweed appdata (`download.opensuse.org/tumbleweed/repo/oss/repodata/repomd.xml`) and Flathub AppStream (`dl.flathub.org/repo/appstream/x86_64/appstream.xml.gz`) | AppStream is distributed under LGPL-2.1-or-later. Metadata is supplied by upstream projects under their own licenses; openSUSE and Flathub catalogs keep the terms of their component packages. Only component identifiers, names, package names, homepage URLs and category names are used. |
 | `debian` | `Section` from Debian main | [debian.org](https://www.debian.org/) | No separate license is declared for the archive index. Each package's copyright and license are documented in the package. Only the `Section` label is used. |
 | `debian-extra` | `Section` from contrib, non-free and non-free-firmware | [debian.org](https://www.debian.org/) | Same as `debian`. |
 | `ubuntu` | `Section` from universe and multiverse | [ubuntu.com](https://ubuntu.com/legal) | The Ubuntu archive has its own terms. Each package keeps its own license. Only the `Section` label is used. |
-| `gentoo` | `CATEGORY` | [gentoo.org](https://www.gentoo.org/) | The ebuild repository is distributed under GPL-2. Only the category name is used. |
-| `freebsd` | `CATEGORIES` | [freebsd.org/ports](https://www.freebsd.org/ports/) | The Ports Collection is distributed under BSD-2-Clause, see `COPYRIGHT` in the ports tree. Only category names are used. |
-| `sbo` | `CATEGORY` | [slackbuilds.org](https://slackbuilds.org/) | Site content is all rights reserved; individual scripts are under their authors' licenses. Only the category name is used. |
-| `pkgsrc` | `CATEGORIES` | [pkgsrc.org](https://pkgsrc.org/) | The pkgsrc tree is distributed under the NetBSD Foundation license (BSD-2-Clause). Individual packages keep their own licenses. Only category names are used. |
+| `gentoo` | `CATEGORY` | [gentoo.org](https://www.gentoo.org/), [Portage snapshot](https://distfiles.gentoo.org/snapshots/portage-latest.tar.xz) `metadata/md5-cache` | The ebuild repository is distributed under GPL-2. The category name and `HOMEPAGE` field are used only to match packages and derive the category. |
+| `freebsd` | `CATEGORIES` | [freebsd.org/ports](https://www.freebsd.org/ports/), [INDEX-14.xz](https://download.freebsd.org/ports/index/INDEX-14.xz) | The Ports Collection is distributed under BSD-2-Clause, see `COPYRIGHT` in the ports tree. The origin category and `WWW` field are used only to match packages and derive the category. |
+| `sbo` | `CATEGORY` | [slackbuilds.org](https://slackbuilds.org/) | Site content is all rights reserved; individual scripts are under their authors' licenses. Only the category name is used. Repology identities may be plain or category-qualified; package name and category must match the index entry. |
+| `pkgsrc` | `CATEGORIES` | [pkgsrc.org](https://pkgsrc.org/) | The pkgsrc tree is distributed under the NetBSD Foundation license (BSD-2-Clause). Individual packages keep their own licenses. The origin category, package name, `HOMEPAGE` field and short description are used; homepage and description corroborate package identity only for otherwise unclassified packages. |
 | `debtags` | Tags | [debtags.debian.org](https://debtags.debian.org/) | GPL-2. Only tag names are used. |
 | `pypi` | Classifiers | [pypi.org](https://pypi.org/) | Classifiers are package metadata under each package's license. Only classifier strings are used. |
 | `repology` | Category names | [repology.org](https://repology.org/) | No data license is published. The maintainer states that Repology imposes no additional restrictions on aggregate data; see [Repology](#repology). |
+| upstream project summary | Short functional description for otherwise unclassified packages | Code-host README of the package homepage (GitHub, GitLab, Codeberg) | README content remains under each project's license. Only the first prose paragraph is read transiently to apply local rules; it is cached under `.cache/kvoidcat/` and is not published in the catalogue or web export. |
 
 ## Project-internal values
 
