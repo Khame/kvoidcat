@@ -1,5 +1,15 @@
 # New packages
 
+## 2026-12-28
+
+New packages: 5
+
+- `oo7` — libraries
+- `python3-cyclopts` — libraries
+- `python3-docstring_parser` — libraries
+- `python3-oo7` — subpackage of `oo7`
+- `python3-rich-rst` — libraries
+
 ## 2026-12-27
 
 New packages: 127
