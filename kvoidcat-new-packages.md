@@ -1,5 +1,842 @@
 # New packages
 
+## 2026-12-30
+
+New packages: 832
+
+- `12to11` — other
+- `FhazEditor` — other
+- `FjordLauncher` — games/launchers
+- `NetworkManager-dinit` — other
+- `Rox-Filer2-QT` — utilities/file-managers
+- `YRadio-Qt` — audio-video/players
+- `abyss-guiutils` — other
+- `abyss-scanner` — other
+- `abyssal` — libraries
+- `abyssal-devel` — subpackage of `abyssal`
+- `abysscursor` — libraries
+- `abysscursor-devel` — subpackage of `abysscursor`
+- `abyssdusk` — other
+- `abyssgraphics` — libraries
+- `abyssgraphics-devel` — subpackage of `abyssgraphics`
+- `abyssland` — desktop-environments/compositors
+- `abyssland-protocols` — other
+- `abysslock` — other
+- `abysspaper` — other
+- `abyssparse` — libraries
+- `abyssparse-devel` — subpackage of `abyssparse`
+- `abysspicker` — other
+- `abysspolkit` — other
+- `abysstoolkit` — other
+- `abysstoolkit-devel` — subpackage of `abysstoolkit`
+- `abyssutils` — libraries
+- `abyssutils-devel` — subpackage of `abyssutils`
+- `abysswire` — libraries
+- `abysswire-devel` — subpackage of `abysswire`
+- `acpid-dinit` — other
+- `ad` — utilities/editors
+- `adw-gtk3-theme` — fonts-themes/themes
+- `aethertune` — audio-video/players
+- `alacritty-graphics` — utilities/terminals
+- `alacritty-graphics-terminfo` — subpackage of `alacritty-graphics`
+- `amorphis` — desktop-environments/screen-lockers
+- `android-studio` — development/ides
+- `anki-git` — education
+- `antares-sql-bin` — development
+- `antigravity` — development
+- `antigravity-ide` — development
+- `anush` — desktop-environments/environments
+- `anush-bspwm` — desktop-environments/environments
+- `anush-dwm` — desktop-environments/environments
+- `anush-herbstluftwm` — desktop-environments/environments
+- `anush-i3` — desktop-environments/environments
+- `anush-openbox` — desktop-environments/environments
+- `anush-skarwm` — desktop-environments/environments
+- `anush-spectrwm` — desktop-environments/environments
+- `anytype` — utilities
+- `appflowy` — office
+- `aralez` — other
+- `argparse` — development
+- `atg` — desktop-environments/environments
+- `azahar` — games/emulators
+- `azaharplus` — other
+- `basilk` — other
+- `bazaar` — system
+- `bazaar-devel` — subpackage of `bazaar`
+- `beeper` — network/chat
+- `biome` — development
+- `bitwarden` — utilities
+- `bitwarden-bin` — other
+- `bitwarden-desktop` — utilities
+- `blackhole-vl-repo` — other
+- `blockbench` — graphics
+- `bluecurve` — utilities
+- `bluez-dinit` — other
+- `bottles` — graphics
+- `boxbuddy` — utilities
+- `brave` — network/browsers
+- `brave-bin` — network/browsers
+- `brave-browser` — network/browsers
+- `brave-browser-origin` — subpackage of `brave-origin`
+- `brave-origin` — network
+- `brave-origin-beta` — network/browsers
+- `bruno` — development
+- `bruno-bin` — development
+- `bspwmbar` — desktop-environments/panels
+- `butterpdf` — office/pdf
+- `butterview` — graphics/viewers
+- `calinator` — other
+- `catppuccin-sddm` — fonts-themes/themes
+- `cattail` — other
+- `chessh` — network/remote-access
+- `chimerautils` — other
+- `chrony-dinit` — other
+- `cinny-desktop` — network
+- `circle-flags` — desktop-environments
+- `clash-verge-rev` — network
+- `clin-rs` — other
+- `clipcat` — desktop-environments
+- `conky-manager2` — system/administration
+- `conky-manager3` — system/settings
+- `crabber` — other
+- `cromite-bin` — other
+- `cryptomator` — office
+- `cstow` — other
+- `custom-toolbox` — system/administration
+- `d77-awesome-appmenu` — other
+- `d77-dwm` — other
+- `d77-slock` — other
+- `d77-slstatus` — other
+- `d77-st` — other
+- `d77-st-terminfo` — subpackage of `d77-st`
+- `d77-surf` — network/browsers
+- `d77run` — other
+- `danksearch` — utilities
+- `darya` — other
+- `dbus-dinit` — other
+- `dcal` — other
+- `dedit` — utilities/editors
+- `deltachat-desktop` — network
+- `deltachat-rpc-server` — network
+- `deno` — development
+- `destilled-fonts` — fonts-themes/fonts
+- `dfiles` — utilities/file-managers
+- `dgop` — utilities
+- `dhcpcd-dinit` — other
+- `dinox` — network/chat
+- `dioxus-cli` — other
+- `discord` — network/chat
+- `dms` — desktop-environments/environments
+- `dms-git` — desktop-environments/environments
+- `dms-greeter` — desktop-environments/display-managers
+- `dms-greeter-git` — desktop-environments/display-managers
+- `dms-shell` — desktop-environments/environments
+- `dms-shell-niri` — subpackage of `dux-shell`
+- `dorion` — network/chat
+- `doublecmd-qt6-bin` — utilities/file-managers
+- `doubletake` — other
+- `doubletake-plasmoid` — other
+- `doubletake-ui` — other
+- `drawio-desktop` — graphics
+- `drunk-call-service` — other
+- `dsearch` — other
+- `dux-edit` — utilities/editors
+- `dux-greeter-git` — desktop-environments/display-managers
+- `dux-icons` — fonts-themes/icons
+- `dux-music` — audio-video/players
+- `dux-qt-base` — libraries
+- `dux-qt-base-devel` — subpackage of `dux-qt-base`
+- `dux-qt-runtime` — libraries
+- `dux-qt-runtime-devel` — subpackage of `dux-qt-runtime`
+- `dux-shell-niri` — subpackage of `dux-shell`
+- `dwl` — utilities
+- `elementary-xfce-icons` — fonts-themes/icons
+- `elio` — utilities/file-managers
+- `elogind-dinit` — other
+- `emacs-lucid` — development
+- `fabric` — network
+- `fabric-cli` — other
+- `fabric-d77` — desktop-environments/environments
+- `facetimehd-dkms` — kernel-drivers-firmware/drivers
+- `facetimehd-firmware` — kernel-drivers-firmware/drivers
+- `feishin` — audio-video/players
+- `ferdium` — network
+- `fingwit` — system/administration
+- `firedragon-bin` — network/browsers
+- `flat-remix-icon-theme` — fonts-themes/icons
+- `flectar-mail` — other
+- `floorp` — network/browsers
+- `flow-control-bin` — utilities/editors
+- `fluffychat` — network/chat
+- `fluffychat-bin` — network/chat
+- `fluux-messenger-bin` — other
+- `fluxcast` — audio-video
+- `fnm` — development
+- `focus-bin` — utilities/editors
+- `font-JetBrainsMono` — fonts-themes/fonts
+- `font-awesome7` — fonts-themes/fonts
+- `font-dotmatrix` — fonts-themes/fonts
+- `foo2zjs-bin` — other
+- `freelens-bin` — network
+- `freetube` — network
+- `freetube-bin` — network
+- `fresh-editor` — utilities/editors
+- `frost-d77` — desktop-environments/environments
+- `gaze` — other
+- `gaze-cinnamon-extension` — other
+- `gaze-gnome-extension` — other
+- `gaze-gui` — other
+- `gaze-hyprlock` — system/security
+- `gaze-kde` — system/settings
+- `ghee` — other
+- `github-desktop` — development
+- `gittop` — development
+- `glide-browser-bin` — network/browsers
+- `go-task` — development/build-tools
+- `google-chrome` — network/browsers
+- `gram` — development/debuggers
+- `gram-bin` — development/debuggers
+- `grayjay` — audio-video/players
+- `grayjay-bin` — audio-video/players
+- `gruvbox-bibata-cursor-theme` — fonts-themes/cursors
+- `gruvbox-gtk-theme` — fonts-themes/themes
+- `gruvbox-icons-theme` — fonts-themes/themes
+- `gruvbox-material-theme` — fonts-themes/themes
+- `gruvbox-papirus-icon-theme` — fonts-themes/icons
+- `grvn-void-repository` — other
+- `gtk3dialog` — development
+- `hardinfo2` — system
+- `heidisql-qt6` — other
+- `helium` — network/browsers
+- `helium-bin` — network/browsers
+- `helium-browser` — network
+- `helium-d77` — other
+- `helixnotes` — office/notes
+- `heroic` — games/tools
+- `heroic-games-launcher` — games
+- `human-theme-gtk` — utilities
+- `hunspell-lij` — subpackage of `libreoffice-dictionaries`
+- `hyfetch` — utilities
+- `hyphen-lij` — subpackage of `libreoffice-dictionaries`
+- `hypnotix` — audio-video
+- `hypocrisy` — desktop-environments/environments
+- `hyprland-repo` — system/administration
+- `ie-r` — other
+- `imenu-git` — other
+- `insomnia` — development
+- `instantassist-git` — other
+- `instantcli` — other
+- `instantlock-git` — other
+- `instantmenu` — other
+- `instantmeta` — other
+- `instantnotify-git` — other
+- `instantsearch-git` — other
+- `instantutils` — other
+- `instantwm` — desktop-environments/window-managers
+- `intel-media-driver-nonfree` — other
+- `intel-media-driver-nonfree-devel` — subpackage of `intel-media-driver-nonfree`
+- `ionwl-git` — desktop-environments/compositors
+- `ipscan` — network
+- `islide-git` — other
+- `job-scheduler` — system/administration
+- `joplin` — office
+- `joshuto` — utilities/file-managers
+- `kaidan` — network/chat
+- `kantele` — other
+- `kimun-notes` — office/notes
+- `kiorg` — utilities/file-managers
+- `konform-browser-bin` — network/browsers
+- `labwc-odyssey` — other
+- `labwc-tweaks-gtk` — other
+- `labwc-tweaks-qt` — other
+- `lazy-backstep-icons` — fonts-themes/icons
+- `lazy-backstep-theme` — fonts-themes/themes
+- `lazy-base-files` — other
+- `lazy-base-system` — other
+- `lazy-catppuccin-tela-mix` — other
+- `lazy-common-config` — other
+- `lazy-fluent-grey` — other
+- `lazy-greetd-dms` — desktop-environments/display-managers
+- `lazy-greetd-noctalia` — desktop-environments/display-managers
+- `lazy-grub` — system/boot
+- `lazy-grub-i386-coreboot` — system/boot
+- `lazy-grub-i386-efi` — system/boot
+- `lazy-grub-utils` — system/boot
+- `lazy-grub-x86_64-efi` — system/boot
+- `lazy-grub-xen` — system/boot
+- `lazy-l10n-hy` — other
+- `lazy-lightdm` — desktop-environments/display-managers
+- `lazy-mango-dms` — other
+- `lazy-nordic-icons` — fonts-themes/icons
+- `lazy-os-prober` — other
+- `lazy-oxwm` — other
+- `lazy-runit` — other
+- `lazy-runit-apparmor` — other
+- `lazy-sddm` — desktop-environments/display-managers
+- `lazy-skarwm-anush` — other
+- `lazy-sonicde` — other
+- `lazy-squared-theme` — fonts-themes/themes
+- `lazy-theme-config` — other
+- `lazy-umbriel-noctalia` — other
+- `lazy-wallpapers` — other
+- `lazy-wdm` — desktop-environments/display-managers
+- `lazy-windowmaker` — other
+- `lazy-xfce` — other
+- `lazy-zfs` — other
+- `lazy-zsh-config` — other
+- `lazygram` — other
+- `lazymark` — development
+- `lazyssh` — system
+- `lazysvctl` — other
+- `leaf` — other
+- `leftwm-theme` — fonts-themes/themes
+- `libgit2-1.9-experimental` — libraries
+- `libgit2-1.9-experimental-devel` — subpackage of `libgit2-1.9-experimental`
+- `libglib-testing` — libraries
+- `libglib-testing-devel` — subpackage of `libglib-testing`
+- `libgringotts` — libraries
+- `libgringotts-devel` — subpackage of `libgringotts`
+- `libgsystemservice` — libraries
+- `libgsystemservice-devel` — subpackage of `libgsystemservice`
+- `libinput-gestures-qt` — libraries
+- `libpng-ladybird` — libraries
+- `librewolf` — network/browsers
+- `libsoup` — network
+- `libsoup-devel` — subpackage of `libsoup`
+- `libsoup-gnome` — subpackage of `libsoup`
+- `libsoup-gnome-devel` — subpackage of `libsoup`
+- `libvgm-player` — libraries
+- `libvirt-dinit` — libraries
+- `lightdm-dinit` — other
+- `lightforge` — other
+- `linux-enable-ir-emitter` — audio-video
+- `linux-ether` — kernel-drivers-firmware/kernel
+- `linux-ether-headers` — subpackage of `linux-ether`
+- `linux6.12-cachyos` — kernel-drivers-firmware/kernel
+- `linux6.12-cachyos-headers` — subpackage of `linux6.12-cachyos`
+- `linux6.18-cachyos` — kernel-drivers-firmware/kernel
+- `linux6.18-cachyos-headers` — subpackage of `linux6.18-cachyos`
+- `localsend` — network/file-sharing
+- `lutgen-cli` — other
+- `lutgen-rs` — other
+- `lutgen-studio` — other
+- `luvarek-alpine-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-artwork` — subpackage of `luvarek-desktop`
+- `luvarek-atelier-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-carbon-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-coast-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-desktop` — desktop-environments/environments
+- `luvarek-ember-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-essora-mint-relaxed-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-essora-theme` — subpackage of `luvarek-desktop`
+- `luvarek-graphite-blue-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-nordik-black-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-nordik-light-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-obsidian-icons` — subpackage of `luvarek-theme-collection`
+- `luvarek-obsidian-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-oled-jade-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-orange-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-pink-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-prism-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-spectrum-theme` — subpackage of `luvarek-theme-collection`
+- `luvarek-terminal` — utilities/terminals
+- `luvarek-theme-collection` — fonts-themes/themes
+- `luvarek-theme-creator` — fonts-themes/themes
+- `luvarek-yellow-theme` — subpackage of `luvarek-theme-collection`
+- `ly-dinit` — other
+- `malcontent` — system/administration
+- `malcontent-devel` — subpackage of `malcontent`
+- `mango` — desktop-environments/window-managers
+- `material-icons-ttf` — fonts-themes/fonts
+- `material-symbols` — fonts-themes/fonts
+- `material-symbols-variable-ttf` — other
+- `material-symbols-variable-woff2` — other
+- `megasync` — network
+- `microsoft-edge` — network/browsers
+- `mihomo` — network
+- `mindwtr-bin` — other
+- `minni` — other
+- `mission-center` — utilities
+- `muCommander-bin` — utilities/file-managers
+- `mullvad-browser` — network/browsers
+- `mullvad-vpn` — system/security
+- `mullvadvpn` — network/vpn
+- `musinator` — audio-video/players
+- `mx-boot-options` — system/settings
+- `mx-boot-repair` — system/boot
+- `mx-live-usb-maker` — system/administration
+- `mx-locale` — system/administration
+- `mx-samba-config` — system/administration
+- `mx-tools` — utilities/launchers
+- `mx-user` — system/administration
+- `nare` — utilities/terminals
+- `nare-lite` — utilities/terminals
+- `ndpm` — system/administration
+- `neofetch` — system
+- `neohtop-bin` — other
+- `nerd-font-jetbrainsmono` — fonts-themes/fonts
+- `nerd-fonts-cascadiacode` — fonts-themes/fonts
+- `niri-d77` — desktop-environments/compositors
+- `niri-odyssey` — desktop-environments/compositors
+- `niri-settings` — desktop-environments/compositors
+- `nixie-clock` — desktop-environments/panels
+- `nmenu` — other
+- `noctalia-qs` — desktop-environments/environments
+- `noctalia-shell` — desktop-environments/environments
+- `noid-artwork` — other
+- `noid-base-files` — other
+- `noid-base-system` — other
+- `noid-base-system-dinit` — other
+- `noid-dinit` — other
+- `noid-welcome` — other
+- `norisk-client` — games/launchers
+- `nova-bluetooth` — other
+- `nvm` — development
+- `nwm` — desktop-environments/window-managers
+- `nwm-omega` — desktop-environments/window-managers
+- `nyancat` — games
+- `obsidian` — development
+- `odin` — science-math
+- `odyssey-base-config` — other
+- `odyssey-browser-ram` — other
+- `odyssey-challenge` — other
+- `odyssey-controlcenter` — other
+- `odyssey-guinit` — system/administration
+- `odyssey-hyprland` — other
+- `odyssey-icon-theme` — fonts-themes/icons
+- `odyssey-kitty` — other
+- `odyssey-labwc` — other
+- `odyssey-mango` — other
+- `odyssey-niri` — other
+- `odyssey-pkg` — other
+- `odyssey-plasma` — other
+- `odyssey-portal-config` — other
+- `odyssey-welcome` — other
+- `odyssey-xbps-gui` — system/administration
+- `oh-my-zsh` — system
+- `ollama` — science-math
+- `ols` — development
+- `omtalk` — network/chat
+- `onlykey` — other
+- `onlyoffice` — office
+- `onlyoffice-bin` — office
+- `onlyoffice-desktopeditors` — office
+- `oo7-ssh-agent` — system/security
+- `opencode-desktop` — other
+- `openfortivpn-gui` — other
+- `openshift-oc` — other
+- `openssh-dinit` — other
+- `openvpn3-indicator-git` — other
+- `oranchelo-icon-theme` — fonts-themes/icons
+- `osmo` — office
+- `ost` — other
+- `oxwm` — desktop-environments/window-managers
+- `passenger-ide-bin` — other
+- `peazip-bin` — utilities/archivers
+- `pelagica-desktop` — other
+- `perl-Class-Mix` — libraries
+- `perl-Crypt-Eksblowfish` — libraries
+- `perl-Device-SerialPort` — libraries
+- `perl-Net-MQTT-Simple` — libraries
+- `perl-Net-WebSocket-Server` — libraries
+- `perl-Number-Bytes-Human` — libraries
+- `perl-Protocol-WebSocket` — libraries
+- `perl-Sys-MemInfo` — libraries
+- `perl-Sys-Mmap` — libraries
+- `pexip-infinity-connect` — other
+- `pik` — system
+- `pmmac` — desktop-environments/environments
+- `pnpm-dbg` — subpackage of `pnpm`
+- `podman-desktop-bin` — development
+- `polkit-dinit` — other
+- `posting` — network
+- `prismlauncher` — games/action
+- `priyomnik` — other
+- `proton-authenticator` — utilities
+- `pup-volume-monitor` — system/filesystems
+- `purple` — other
+- `pwm` — desktop-environments/window-managers
+- `python3-FVS` — libraries
+- `python3-click-default-group` — libraries
+- `python3-curl-cffi` — libraries
+- `python3-msal` — libraries
+- `python3-openapi-pydantic` — libraries
+- `python3-pychromecast` — libraries
+- `python3-pydantic-settings` — libraries
+- `python3-pystray` — libraries
+- `qsd77` — other
+- `qt6gtk2` — fonts-themes/themes
+- `qt6pas` — libraries
+- `qt6pas-devel` — subpackage of `qt6pas`
+- `quran-companion` — education
+- `readest-bin` — office/e-books
+- `renCal` — other
+- `resterm` — network
+- `reynfetch` — other
+- `river-status` — other
+- `rox-filer2` — utilities/file-managers
+- `ruffle` — audio-video/players
+- `rura` — system
+- `rustdesk-bin` — other
+- `sable-desktop` — network/chat
+- `sbm-rs` — other
+- `scenefx0.5` — other
+- `scenefx0.5-devel` — subpackage of `scenefx0.5`
+- `scroll` — desktop-environments/compositors
+- `sdbus-cpp` — development
+- `sddm-dinit` — other
+- `seamonkey` — network/mail
+- `seatd-dinit` — other
+- `sesh` — other
+- `sev-git` — utilities/editors
+- `sfwbar` — desktop-environments
+- `siproxylin` — other
+- `skarwm` — other
+- `skykeep` — other
+- `slack-desktop` — other
+- `smartgit` — development
+- `smile` — desktop-environments
+- `snip` — network
+- `solaar` — utilities
+- `somewm` — desktop-environments/compositors
+- `somewm-wlroots` — desktop-environments/compositors
+- `somewm-wlroots-devel` — subpackage of `somewm-wlroots`
+- `sonic-accounts-integration` — system/settings
+- `sonic-accounts-integration-devel` — subpackage of `sonic-accounts-integration`
+- `sonic-activities` — libraries
+- `sonic-activities-devel` — subpackage of `sonic-activities`
+- `sonic-activities-stats` — libraries
+- `sonic-activities-stats-devel` — subpackage of `sonic-activities-stats`
+- `sonic-activity-manager-daemon` — desktop-environments
+- `sonic-audio-applet-pulse` — desktop-environments/panels
+- `sonic-bluetooth-runtime` — network
+- `sonic-breeze` — fonts-themes/themes
+- `sonic-breeze-sddm` — fonts-themes/themes
+- `sonic-browser-integration` — desktop-environments
+- `sonic-crypto-library` — libraries
+- `sonic-crypto-library-devel` — subpackage of `sonic-crypto-library`
+- `sonic-daemon` — desktop-environments
+- `sonic-daemon-devel` — subpackage of `sonic-daemon`
+- `sonic-decoration` — libraries
+- `sonic-decoration-devel` — subpackage of `sonic-decoration`
+- `sonic-desktop-interface` — desktop-environments
+- `sonic-disks` — utilities/disk-utils
+- `sonic-dr-robotnik` — system/administration
+- `sonic-drawing-tablet` — system/settings
+- `sonic-ecco` — utilities/file-managers
+- `sonic-exiv2-library` — libraries
+- `sonic-exiv2-library-devel` — subpackage of `sonic-exiv2-library`
+- `sonic-file-search-ui` — utilities
+- `sonic-firewall` — system/security
+- `sonic-frameworks-addons-downloader` — libraries
+- `sonic-frameworks-addons-downloader-devel` — subpackage of `sonic-frameworks-addons-downloader`
+- `sonic-frameworks-app-info` — libraries
+- `sonic-frameworks-app-info-devel` — subpackage of `sonic-frameworks-app-info`
+- `sonic-frameworks-archive` — libraries
+- `sonic-frameworks-archive-devel` — subpackage of `sonic-frameworks-archive`
+- `sonic-frameworks-auth` — libraries
+- `sonic-frameworks-auth-devel` — subpackage of `sonic-frameworks-auth`
+- `sonic-frameworks-auth-tools` — system/security
+- `sonic-frameworks-autocomplete` — libraries
+- `sonic-frameworks-autocomplete-devel` — subpackage of `sonic-frameworks-autocomplete`
+- `sonic-frameworks-barcode` — libraries
+- `sonic-frameworks-barcode-devel` — subpackage of `sonic-frameworks-barcode`
+- `sonic-frameworks-bluetooth` — libraries
+- `sonic-frameworks-bluetooth-devel` — subpackage of `sonic-frameworks-bluetooth`
+- `sonic-frameworks-bookmarks` — libraries
+- `sonic-frameworks-bookmarks-devel` — subpackage of `sonic-frameworks-bookmarks`
+- `sonic-frameworks-cmake-modules` — development/build-tools
+- `sonic-frameworks-color-scheme` — libraries
+- `sonic-frameworks-color-scheme-devel` — subpackage of `sonic-frameworks-color-scheme`
+- `sonic-frameworks-core-addons` — libraries
+- `sonic-frameworks-core-addons-devel` — subpackage of `sonic-frameworks-core-addons`
+- `sonic-frameworks-crash-handler` — libraries
+- `sonic-frameworks-crash-handler-devel` — subpackage of `sonic-frameworks-crash-handler`
+- `sonic-frameworks-data-models` — libraries
+- `sonic-frameworks-data-models-devel` — subpackage of `sonic-frameworks-data-models`
+- `sonic-frameworks-data-views` — libraries/gui-toolkits
+- `sonic-frameworks-data-views-devel` — subpackage of `sonic-frameworks-data-views`
+- `sonic-frameworks-dbus` — libraries
+- `sonic-frameworks-dbus-devel` — subpackage of `sonic-frameworks-dbus`
+- `sonic-frameworks-device-integration` — libraries
+- `sonic-frameworks-device-integration-devel` — subpackage of `sonic-frameworks-device-integration`
+- `sonic-frameworks-doctools` — libraries
+- `sonic-frameworks-doctools-devel` — subpackage of `sonic-frameworks-doctools`
+- `sonic-frameworks-feeds` — libraries
+- `sonic-frameworks-feeds-devel` — subpackage of `sonic-frameworks-feeds`
+- `sonic-frameworks-file-metadata` — libraries
+- `sonic-frameworks-file-metadata-devel` — subpackage of `sonic-frameworks-file-metadata`
+- `sonic-frameworks-file-search` — libraries
+- `sonic-frameworks-file-search-devel` — subpackage of `sonic-frameworks-file-search`
+- `sonic-frameworks-gui-addons` — libraries
+- `sonic-frameworks-gui-addons-devel` — subpackage of `sonic-frameworks-gui-addons`
+- `sonic-frameworks-gui-addons-geo-uri-handler` — libraries
+- `sonic-frameworks-holidays` — libraries
+- `sonic-frameworks-holidays-devel` — subpackage of `sonic-frameworks-holidays`
+- `sonic-frameworks-icon-themes` — fonts-themes/themes
+- `sonic-frameworks-icon-themes-devel` — subpackage of `sonic-frameworks-icon-themes`
+- `sonic-frameworks-idle-tracker` — libraries
+- `sonic-frameworks-idle-tracker-devel` — subpackage of `sonic-frameworks-idle-tracker`
+- `sonic-frameworks-image-formats` — libraries/graphics
+- `sonic-frameworks-init-info` — libraries
+- `sonic-frameworks-init-info-devel` — subpackage of `sonic-frameworks-init-info`
+- `sonic-frameworks-internationalization` — libraries
+- `sonic-frameworks-internationalization-devel` — subpackage of `sonic-frameworks-internationalization`
+- `sonic-frameworks-io` — libraries
+- `sonic-frameworks-io-devel` — subpackage of `sonic-frameworks-io`
+- `sonic-frameworks-io-extras` — libraries
+- `sonic-frameworks-io-fuse` — system/filesystems
+- `sonic-frameworks-ipc` — libraries
+- `sonic-frameworks-ipc-devel` — subpackage of `sonic-frameworks-ipc`
+- `sonic-frameworks-keybind` — libraries
+- `sonic-frameworks-keybind-devel` — subpackage of `sonic-frameworks-keybind`
+- `sonic-frameworks-keyring` — libraries
+- `sonic-frameworks-keyring-devel` — subpackage of `sonic-frameworks-keyring`
+- `sonic-frameworks-keyring-pam` — system/security
+- `sonic-frameworks-logging` — libraries
+- `sonic-frameworks-logging-devel` — subpackage of `sonic-frameworks-logging`
+- `sonic-frameworks-modemmanager` — libraries
+- `sonic-frameworks-modemmanager-devel` — subpackage of `sonic-frameworks-modemmanager`
+- `sonic-frameworks-networkmanager` — libraries
+- `sonic-frameworks-networkmanager-devel` — subpackage of `sonic-frameworks-networkmanager`
+- `sonic-frameworks-notification-settings` — libraries
+- `sonic-frameworks-notification-settings-devel` — subpackage of `sonic-frameworks-notification-settings`
+- `sonic-frameworks-notifications` — libraries
+- `sonic-frameworks-notifications-devel` — subpackage of `sonic-frameworks-notifications`
+- `sonic-frameworks-open-collab` — libraries
+- `sonic-frameworks-open-collab-devel` — subpackage of `sonic-frameworks-open-collab`
+- `sonic-frameworks-package` — libraries
+- `sonic-frameworks-package-devel` — subpackage of `sonic-frameworks-package`
+- `sonic-frameworks-progress-ui` — libraries/gui-toolkits
+- `sonic-frameworks-progress-ui-devel` — subpackage of `sonic-frameworks-progress-ui`
+- `sonic-frameworks-pseudo-terminal` — libraries
+- `sonic-frameworks-pseudo-terminal-devel` — subpackage of `sonic-frameworks-pseudo-terminal`
+- `sonic-frameworks-purpose` — libraries
+- `sonic-frameworks-purpose-devel` — subpackage of `sonic-frameworks-purpose`
+- `sonic-frameworks-qml-bridge` — libraries
+- `sonic-frameworks-qml-bridge-devel` — subpackage of `sonic-frameworks-qml-bridge`
+- `sonic-frameworks-qt-integration` — libraries
+- `sonic-frameworks-qt-integration-devel` — subpackage of `sonic-frameworks-qt-integration`
+- `sonic-frameworks-quick-charts` — libraries
+- `sonic-frameworks-quick-charts-devel` — subpackage of `sonic-frameworks-quick-charts`
+- `sonic-frameworks-quick-desktop-style` — fonts-themes/themes
+- `sonic-frameworks-quick-desktop-style-devel` — subpackage of `sonic-frameworks-quick-desktop-style`
+- `sonic-frameworks-quick-silver-style` — fonts-themes/themes
+- `sonic-frameworks-quick-ui` — libraries
+- `sonic-frameworks-quick-ui-addons` — libraries
+- `sonic-frameworks-quick-ui-addons-devel` — subpackage of `sonic-frameworks-quick-ui-addons`
+- `sonic-frameworks-quick-ui-devel` — subpackage of `sonic-frameworks-quick-ui`
+- `sonic-frameworks-root-shell` — system/security
+- `sonic-frameworks-root-shell-devel` — subpackage of `sonic-frameworks-root-shell`
+- `sonic-frameworks-runner` — libraries
+- `sonic-frameworks-runner-devel` — subpackage of `sonic-frameworks-runner`
+- `sonic-frameworks-settings` — libraries
+- `sonic-frameworks-settings-devel` — subpackage of `sonic-frameworks-settings`
+- `sonic-frameworks-settings-ui` — libraries/gui-toolkits
+- `sonic-frameworks-settings-ui-devel` — subpackage of `sonic-frameworks-settings-ui`
+- `sonic-frameworks-settings-utils` — system/settings
+- `sonic-frameworks-settings-utils-devel` — subpackage of `sonic-frameworks-settings-utils`
+- `sonic-frameworks-silver-icons` — fonts-themes/icons
+- `sonic-frameworks-silver-icons-library` — fonts-themes/icons
+- `sonic-frameworks-silver-icons-library-devel` — subpackage of `sonic-frameworks-silver-icons-library`
+- `sonic-frameworks-spell-check` — libraries
+- `sonic-frameworks-spell-check-devel` — subpackage of `sonic-frameworks-spell-check`
+- `sonic-frameworks-status-notification` — libraries
+- `sonic-frameworks-status-notification-devel` — subpackage of `sonic-frameworks-status-notification`
+- `sonic-frameworks-svg` — libraries
+- `sonic-frameworks-svg-devel` — subpackage of `sonic-frameworks-svg`
+- `sonic-frameworks-syntax-highlighting` — libraries
+- `sonic-frameworks-syntax-highlighting-devel` — subpackage of `sonic-frameworks-syntax-highlighting`
+- `sonic-frameworks-text-codec` — libraries
+- `sonic-frameworks-text-codec-devel` — subpackage of `sonic-frameworks-text-codec`
+- `sonic-frameworks-text-editor` — utilities/editors
+- `sonic-frameworks-text-editor-devel` — subpackage of `sonic-frameworks-text-editor`
+- `sonic-frameworks-text-widgets` — libraries/gui-toolkits
+- `sonic-frameworks-text-widgets-devel` — subpackage of `sonic-frameworks-text-widgets`
+- `sonic-frameworks-ui-components` — libraries/gui-toolkits
+- `sonic-frameworks-ui-components-devel` — subpackage of `sonic-frameworks-ui-components`
+- `sonic-frameworks-unit-conversion` — libraries
+- `sonic-frameworks-unit-conversion-devel` — subpackage of `sonic-frameworks-unit-conversion`
+- `sonic-frameworks-user-feedback` — libraries
+- `sonic-frameworks-user-feedback-devel` — subpackage of `sonic-frameworks-user-feedback`
+- `sonic-frameworks-via` — libraries
+- `sonic-frameworks-via-devel` — subpackage of `sonic-frameworks-via`
+- `sonic-frameworks-widgets-addons` — libraries/gui-toolkits
+- `sonic-frameworks-widgets-addons-devel` — subpackage of `sonic-frameworks-widgets-addons`
+- `sonic-frameworks-windowsystem` — libraries
+- `sonic-frameworks-windowsystem-devel` — subpackage of `sonic-frameworks-windowsystem`
+- `sonic-frameworks-xml-gui` — libraries/gui-toolkits
+- `sonic-frameworks-xml-gui-devel` — subpackage of `sonic-frameworks-xml-gui`
+- `sonic-frameworks-zeroconf` — libraries
+- `sonic-frameworks-zeroconf-devel` — subpackage of `sonic-frameworks-zeroconf`
+- `sonic-gtk-theme-bridge` — desktop-environments
+- `sonic-interface-libraries` — libraries
+- `sonic-interface-libraries-devel` — subpackage of `sonic-interface-libraries`
+- `sonic-keybind-daemon` — libraries
+- `sonic-keybind-daemon-devel` — subpackage of `sonic-keybind-daemon`
+- `sonic-keyboard` — desktop-environments
+- `sonic-launcher-menu-edit` — desktop-environments
+- `sonic-login-manager` — desktop-environments/display-managers
+- `sonic-network-manager` — desktop-environments/panels
+- `sonic-night-light` — desktop-environments
+- `sonic-night-light-devel` — subpackage of `sonic-night-light`
+- `sonic-oxygen` — fonts-themes/themes
+- `sonic-oxygen-icons` — fonts-themes/icons
+- `sonic-oxygen-sounds` — fonts-themes/themes
+- `sonic-partition-manager` — utilities/disk-utils
+- `sonic-pipewire` — libraries/multimedia
+- `sonic-pipewire-devel` — subpackage of `sonic-pipewire`
+- `sonic-plasma5-support-library` — libraries
+- `sonic-plasma5-support-library-devel` — subpackage of `sonic-plasma5-support-library`
+- `sonic-polkit` — libraries
+- `sonic-polkit-agent` — system/security
+- `sonic-polkit-devel` — subpackage of `sonic-polkit`
+- `sonic-power-management` — system/power-management
+- `sonic-print-management` — system/administration
+- `sonic-pulseaudio-library` — libraries
+- `sonic-pulseaudio-library-devel` — subpackage of `sonic-pulseaudio-library`
+- `sonic-qt-accounts-library` — libraries
+- `sonic-qt-accounts-library-devel` — subpackage of `sonic-qt-accounts-library`
+- `sonic-qt-theme-bridge` — desktop-environments
+- `sonic-quick-image-editor` — graphics/image-editors
+- `sonic-quick-image-editor-devel` — subpackage of `sonic-quick-image-editor`
+- `sonic-rdp` — libraries
+- `sonic-screen` — desktop-environments
+- `sonic-screen-library` — desktop-environments
+- `sonic-screen-library-devel` — subpackage of `sonic-screen-library`
+- `sonic-screenies` — utilities/screenshots
+- `sonic-screenlocker` — libraries
+- `sonic-screenlocker-devel` — subpackage of `sonic-screenlocker`
+- `sonic-silver` — fonts-themes/themes
+- `sonic-silver-gtk` — fonts-themes/themes
+- `sonic-silver-sddm` — fonts-themes/themes
+- `sonic-ssh-password-prompt` — system/security
+- `sonic-system-info` — utilities/system-info
+- `sonic-system-log` — system/administration
+- `sonic-system-monitor` — system/administration
+- `sonic-system-monitor-library` — libraries
+- `sonic-system-monitor-library-devel` — subpackage of `sonic-system-monitor-library`
+- `sonic-system-stats` — system/administration
+- `sonic-terminal` — utilities/terminals
+- `sonic-terminal-tools` — system/administration
+- `sonic-thunderbolt` — system/settings
+- `sonic-tv-interface` — desktop-environments
+- `sonic-vault` — system/security
+- `sonic-win` — audio-video
+- `sonic-win-devel` — subpackage of `sonic-win`
+- `sonic-workspace` — libraries
+- `sonic-workspace-addons` — desktop-environments
+- `sonic-workspace-devel` — subpackage of `sonic-workspace`
+- `sonic-workspace-library` — libraries
+- `sonic-workspace-wallpapers` — libraries
+- `sonic-workspace-x11` — desktop-environments
+- `sonic-write-daemon` — desktop-environments
+- `sonicde-meta` — desktop-environments/environments
+- `sonicde-repo` — other
+- `spice-up` — office
+- `spitfire` — desktop-environments/compositors
+- `spotify` — audio-video/players
+- `sshpilot` — network
+- `sshu` — other
+- `strata` — utilities/file-managers
+- `superproductivity` — office
+- `sway-scroll` — desktop-environments/compositors
+- `sway-things` — other
+- `switcheroo` — graphics
+- `sxbar` — desktop-environments
+- `sysentra` — other
+- `tabbed-dock` — other
+- `tailscale-dinit` — other
+- `tauon-bin` — audio-video/players
+- `tauri` — other
+- `teams-cli` — other
+- `telegramtui` — other
+- `tenacity` — audio-video
+- `termscp-bin` — other
+- `termv-gui` — audio-video/streaming
+- `themix` — other
+- `thorium-browser-avx2` — other
+- `thunar-shares-plugin` — desktop-environments
+- `tiny-rdm-bin` — other
+- `tlp-dinit` — other
+- `tomar` — other
+- `ttt` — network
+- `tutanota-desktop` — network/mail
+- `tutanota-desktop-bin` — other
+- `twine` — development
+- `twostepsback-theme-gtk` — other
+- `ueberzugpp` — graphics
+- `uefi-manager` — system/administration
+- `umbriel-git` — desktop-environments/compositors
+- `ungoogled-chromium` — network/browsers
+- `upscayl` — graphics
+- `utumno` — desktop-environments/environments
+- `uutils-coreutils` — system
+- `v-analyzer` — development
+- `valent-git` — other
+- `vdu_controls` — other
+- `vicinae` — development/debuggers
+- `vicinae-bin` — other
+- `visual-studio-code` — development/ides
+- `visual-studio-code-insiders` — other
+- `vkmark` — graphics
+- `vlang` — development
+- `vscodium` — development/ides
+- `vuru` — other
+- `wails3` — development/debuggers
+- `wallpaper_not-engine` — other
+- `wallpaperengine-git` — other
+- `wallpaperengine-gui` — other
+- `wasp` — desktop-environments/compositors
+- `waterfox` — network
+- `wayle` — utilities
+- `wayscriber` — other
+- `wayscriber-configurator` — other
+- `wdm` — utilities
+- `webapp-manager` — system/administration
+- `whiplash` — desktop-environments/compositors
+- `wideriver` — desktop-environments/window-managers
+- `winboat-bin` — other
+- `windterm-bin` — other
+- `wine-pure` — system/virtualization
+- `wine-pure-common` — subpackage of `wine-pure`
+- `wine-pure-devel` — subpackage of `wine-pure`
+- `wine-pure-tools` — subpackage of `wine-pure`
+- `wlctl` — system/settings
+- `wlmaker` — desktop-environments/window-managers
+- `wmake-zones` — other
+- `wmd77` — desktop-environments/window-managers
+- `wmpulsemixer` — desktop-environments
+- `wpa_supplicant-dinit` — other
+- `wps-office` — office
+- `xdg-desktop-portal-abyss` — other
+- `xdg-desktop-portal-sonicde` — desktop-environments
+- `xdg-desktop-portal-umbriel-git` — other
+- `xfce4-applemenu-plugin` — other
+- `xfce4-dynamic-workspaces` — other
+- `xfce4-hotcorner-plugin` — other
+- `xfce4-launcher-plugin` — other
+- `xfce4-mpris-controls-plugin` — other
+- `xlibre-repo` — system/administration
+- `xmonad` — utilities
+- `yaak-bin` — other
+- `yandex-browser` — network/browsers
+- `yarr` — network
+- `youtube-music` — audio-video
+- `yserver` — utilities
+- `yubioath-flutter` — system/security
+- `zaku` — other
+- `zap-rs` — system/administration
+- `zapzap` — network/chat
+- `zed` — development/ides
+- `zed-bin` — development/ides
+- `zig-0.16` — development
+- `zig15` — development
+- `zig16` — development
+- `zkpurge` — other
+- `zoneminder` — network
+- `zsh-theme-powerlevel10k` — utilities
+
 ## 2026-12-28
 
 New packages: 5
