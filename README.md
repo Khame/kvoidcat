@@ -1,180 +1,56 @@
 # KVoidCat — Void Linux package catalogue
 
-Public catalog releases for KVoidCat. Catalogs are updated daily.
+KVoidCat is an independent, unofficial catalogue of Void Linux packages. Browse and search packages by category, repository and availability on the [KVoidCat website](https://kvoidcat.khame.dev/). It is not affiliated with or endorsed by the Void Linux project.
 
-KVoidCat is an unofficial catalogue for Void Linux, maintained independently by Khame. It is not affiliated with or endorsed by the Void Linux project or its maintainers.
+## Catalogue at a glance
 
-Names and trademarks belong to their respective owners; see [NOTICE](NOTICE) for attribution.
+| Metric | Count |
+| --- | ---: |
+| Packages | 30,368 |
+| Categorized | 11,207 |
+| Subpackages | 19,159 |
+| Unclassified | 2 |
+| Conflicts | 7,662 |
+| Repositories | 24 |
 
-- Web catalogue: [kvoidcat.khame.dev](https://kvoidcat.khame.dev)
-- Latest catalog: [catalog-latest.json](https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json)
-- Dated catalogs: [Releases](https://github.com/Khame/kvoidcat/releases)
-- New package history: [kvoidcat-new-packages.md](kvoidcat-new-packages.md)
-- Latest report: [report.md](https://github.com/Khame/kvoidcat/releases/latest/download/report.md)
+Counts include subpackages. Packages available from several repositories are counted once in the catalogue. Source templates do not imply binary availability.
+
+## Browse and download
+
+- [Web catalogue](https://kvoidcat.khame.dev/)
+- [Latest catalogue (JSON)](https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json)
+- [Dated releases](https://github.com/Khame/kvoidcat/releases)
+- [New package history](kvoidcat-new-packages.md)
+- [Latest report](https://github.com/Khame/kvoidcat/releases/latest/download/report.md)
+- [Data sources and repository counts](SOURCES.md)
 
 ## Categories
 
-```text
-Audio & Video: music, video and streaming
-├── players
-├── editors
-├── recording
-├── production
-├── streaming
-├── converters
-├── audio-servers
-└── disc-burning
+- **Audio & Video**: players, editors, recording, production, streaming, converters, audio-servers, disc-burning
+- **Development**: ides, compilers, build-tools, debuggers, version-control, testing
+- **Education**: learning, teaching, reference, typing, flashcards
+- **Games**: action, adventure, rpg, strategy, puzzle, arcade, board, card, shooters, simulation, sports, emulators, engines, launchers, tools
+- **Graphics**: image-editors, viewers, vector, 3d, photography, scanning
+- **Network**: browsers, mail, chat, file-sharing, torrent, vpn, remote-access, monitoring, download
+- **Office**: word-processing, spreadsheets, presentations, pdf, finance, calendar, notes, e-books
+- **Science & Math**: math, physics, chemistry, astronomy, biology, gis, cad, electronics
+- **System**: settings, administration, security, virtualization, boot, filesystems, backup, containers, power-management
+- **Utilities**: editors, file-managers, terminals, archivers, accessibility, text-tools, disk-utils, launchers, screenshots, system-info, calculators
+- **Ham Radio**: sdr, logging, digital-modes, rig-control
+- **Libraries**: gui-toolkits, multimedia, networking, system, compression, crypto, databases, graphics
+- **Servers & Databases**: databases, web-servers, mail-servers, dns, storage
+- **Desktop Environments & WMs**: environments, window-managers, compositors, display-managers, panels, screen-lockers
+- **Fonts & Themes**: fonts, icons, themes, cursors
+- **Kernel, Drivers & Firmware**: kernel, drivers, firmware
+- **Documentation**: man-pages, docs
+- **Other**
 
-Development: programming, compilers and build tools
-├── ides
-├── compilers
-├── build-tools
-├── debuggers
-├── version-control
-└── testing
-
-Education: learning, teaching and reference
-├── learning
-├── teaching
-├── reference
-├── typing
-└── flashcards
-
-Games: genres, emulators, engines, launchers and tools
-├── action
-├── adventure
-├── rpg
-├── strategy
-├── puzzle
-├── arcade
-├── board
-├── card
-├── shooters
-├── simulation
-├── sports
-├── emulators
-├── engines
-├── launchers
-└── tools
-
-Graphics: image editors, 3D and design
-├── image-editors
-├── viewers
-├── vector
-├── 3d
-├── photography
-└── scanning
-
-Network: browsers, mail, chat and VPN
-├── browsers
-├── mail
-├── chat
-├── file-sharing
-├── torrent
-├── vpn
-├── remote-access
-├── monitoring
-└── download
-
-Office: documents, PDF, finance and calendar
-├── word-processing
-├── spreadsheets
-├── presentations
-├── pdf
-├── finance
-├── calendar
-├── notes
-└── e-books
-
-Science & Math: math, science, GIS and CAD
-├── math
-├── physics
-├── chemistry
-├── astronomy
-├── biology
-├── gis
-├── cad
-└── electronics
-
-System: settings, security, boot and backup
-├── settings
-├── administration
-├── security
-├── virtualization
-├── boot
-├── filesystems
-├── backup
-├── containers
-└── power-management
-
-Utilities: editors, terminals, file and disk tools
-├── editors
-├── file-managers
-├── terminals
-├── archivers
-├── accessibility
-├── text-tools
-├── disk-utils
-├── launchers
-├── screenshots
-├── system-info
-└── calculators
-
-Ham Radio: SDR and radio logging
-├── sdr
-├── logging
-├── digital-modes
-└── rig-control
-
-Libraries: GUI toolkits and shared libraries
-├── gui-toolkits
-├── multimedia
-├── networking
-├── system
-├── compression
-├── crypto
-├── databases
-└── graphics
-
-Servers & Databases: databases, web and mail servers
-├── databases
-├── web-servers
-├── mail-servers
-├── dns
-└── storage
-
-Desktop Environments & WMs: desktops, window managers and compositors
-├── environments
-├── window-managers
-├── compositors
-├── display-managers
-├── panels
-└── screen-lockers
-
-Fonts & Themes: fonts, icons, themes and cursors
-├── fonts
-├── icons
-├── themes
-└── cursors
-
-Kernel, Drivers & Firmware: kernel, drivers and firmware
-├── kernel
-├── drivers
-└── firmware
-
-Documentation: man pages and docs
-├── man-pages
-└── docs
-
-Other: unclassified packages
-```
-
-This repository contains catalog data, reports, update history and the public contribution format. The classification engine remains private.
+The [taxonomy](taxonomy.json) defines the categories, subcategories and tags. Catalogue entries provide classification, confidence, source attribution and repository availability; subpackages can inherit their base package's classification through `of`.
 
 ## Contributions
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the preview contribution format. Production ingestion is not enabled yet.
+Use **Suggest a correction** on the website or follow [CONTRIBUTING.md](CONTRIBUTING.md). Proposals require maintainer review before publication.
 
-## Development
+## Licences and attribution
 
-Developed with AI assistance for code, tests, and documentation. Maintained by Khame.
+Project-authored catalogue data is dedicated to the public domain under [CC0 1.0](LICENSE-DATA). See [LICENSE](LICENSE), [NOTICE](NOTICE) and [SOURCES.md](SOURCES.md) for licence terms and third-party attribution. The catalogue is informational and does not replace the package manager's own records.

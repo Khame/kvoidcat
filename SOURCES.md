@@ -1,42 +1,40 @@
 # Data sources
 
-KVoidCat builds `catalog.json` from metadata that package repositories
-publish. This file records what the build takes from each source, where the
-source lives, and the terms attached to it.
-
-A catalog entry contains the package name, one category from the project
-taxonomy, an optional subcategory, normalized tags, a confidence value and
-the source that supplied the category. The catalog does not contain raw
-source labels, source code, patches, build scripts, package contents or
-long descriptions. Raw labels are kept in the build inputs, such as
-`data/repology-categories.json` and the files in `mappings/`. The optional
-web export adds `short_desc`, `homepage` and `version` from the Void Linux
-repodata; see [Web export](#web-export).
+KVoidCat combines package inventory metadata and classification evidence. A package name appears once in the catalogue, even if it is available from several repositories. Repository totals include subpackages and may overlap.
 
 ## Package repository inventories
 
-`repositories.json` lists package inventories. Repository references and
-availability are stored per package in the optional `repositories` entry map
-(`binary` for a published binary repository package, `template` for a source
-template, `extra` for an explicit `overrides.json` extra package). Packages
-present in several repositories stay one catalogue entry and keep every
-reference.
+| Repository | Role | Packages | Upstream | Terms |
+| --- | --- | ---: | --- | --- |
+| Void Linux current | official | 14,856 | [Void Linux current](https://repo-default.voidlinux.org/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Void Linux nonfree | official | 67 | [Void Linux nonfree](https://repo-default.voidlinux.org/current/nonfree/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Void Linux multilib | official | 5,754 | [Void Linux multilib](https://repo-default.voidlinux.org/current/multilib/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Void Linux multilib nonfree | official | 21 | [Void Linux multilib nonfree](https://repo-default.voidlinux.org/current/multilib/nonfree/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Void Linux debug | official | 8,314 | [Void Linux debug](https://repo-default.voidlinux.org/current/debug/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Khame XBPS repository | owner | 6 | [Khame XBPS repository](https://khame.github.io/void-packages/x86_64-repodata) | Owner repository; repository files MIT; individual package metadata retains its licence. |
+| oSoWoSo OCO repository | community | 410 | [oSoWoSo OCO repository](https://repo.osowoso.org/x86_64/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Black Hole repository | community | 122 | [Black Hole repository](https://mirror.black-hole.dev/x86_64/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Universal Repo | community | 115 | [Universal Repo](https://universalrepo.pages.dev/void/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| SonicDE | community | 233 | [SonicDE](https://github.com/sonicde-void/sonicde-void/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Sofijacom | community | 70 | [Sofijacom](https://github.com/sofijacom/void-package/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| DUX | community | 17 | [DUX](https://void.duxlabs.dev/dux-repo/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| DMS | community | 4 | [DMS](https://void.duxlabs.dev/dms/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Hyprland (Sofijacom) | community | 33 | [Hyprland (Sofijacom)](https://raw.githubusercontent.com/sofijacom/hyprland-void/repository-x86_64-glibc/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| COSMIC | community | 39 | [COSMIC](https://repo.sys109.de/repo/x86_64/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| XLibre | community | 47 | [XLibre](https://github.com/xlibre-void/xlibre/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| AbyssWM | community | 24 | [AbyssWM](https://raw.githubusercontent.com/AbyssWM/void/main/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| GRVN | community | 14 | [GRVN](https://github.com/grvn/void-packages/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| LazyLinux | community | 350 | [LazyLinux](https://github.com/lazylinuxos/lazy-repo/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Noid Linux | community | 145 | [Noid Linux](https://github.com/noid-linux/xbps-repo/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| d77void | community | 89 | [d77void](https://downloads.sourceforge.net/project/d77void/d77void-repo/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| Odyssey Linux | community | 129 | [Odyssey Linux](https://repo.odysseylinux.org/odyssey-repo/x86_64/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| VUP | community | 37 | [VUP](https://github.com/VUP-Linux/vup) | Binary inventory; individual package metadata retains its licence. |
+| oSoWoSo OCO templates | community | 429 | [oSoWoSo OCO templates](https://github.com/oSoWoSo/oco/archive/refs/heads/OCO.tar.gz) | Source templates; repository LICENSE is BSD-2-Clause-style for OCO. |
+| Awesome Void Linux | discovery | — | [Awesome Void Linux](https://github.com/oSoWoSo/awesome-void-linux/archive/refs/heads/main.tar.gz) | GPL-3.0 discovery index; names, URLs, descriptions and section metadata only. |
 
-| Repository ID | Role | Upstream | Terms and limitations |
-| --- | --- | --- | --- |
-| `void-current` | `official` | [Void Linux current](https://repo-default.voidlinux.org/current/x86_64-repodata) | Official Void Linux binary repository. Repodata supplies package names, versions, `sourcepkg`, `short_desc` and `homepage`. Package metadata remains under each package's license. |
-| `void-nonfree` | `official` | [Void Linux nonfree](https://repo-default.voidlinux.org/current/nonfree/x86_64-repodata) | Official Void Linux nonfree repository. Same fields and terms as `void-current`. |
-| `void-multilib` | `official` | [Void Linux multilib](https://repo-default.voidlinux.org/current/multilib/x86_64-repodata) | Official Void Linux multilib repository. Same fields and terms as `void-current`. |
-| `void-multilib-nonfree` | `official` | [Void Linux multilib nonfree](https://repo-default.voidlinux.org/current/multilib/nonfree/x86_64-repodata) | Official Void Linux multilib nonfree repository. Same fields and terms as `void-current`. |
-| `void-debug` | `official` | [Void Linux debug](https://repo-default.voidlinux.org/current/debug/x86_64-repodata) | Official Void Linux debug repository. Same fields and terms as `void-current`. Debug packages are separate binary packages, not additional applications. |
-| `khame` | `owner` | [Khame XBPS repository](https://khame.github.io/void-packages/) | Owner-maintained binary repository, not official Void Linux. The repository files are MIT licensed; package metadata remains under each package's license. Repodata supplies names, versions, `sourcepkg`, `short_desc` and `homepage`. |
-| `oco-binary` | `community` | [oSoWoSo OCO repository](https://repo.osowoso.org/x86_64/) | Community binary repository, not official Void Linux. Repodata supplies names, versions, `sourcepkg`, `short_desc` and `homepage`. Package metadata remains under each package's license. |
-| `oco` | `community` | [oSoWoSo OCO](https://github.com/oSoWoSo/oco) (Codeberg mirror: [oSoWoSo/oco](https://codeberg.org/oSoWoSo/oco)) | Community source-template collection, not a binary repository. The repository `LICENSE` is BSD-2-Clause-style. Only `pkgname`, `version`, `revision`, `short_desc`, `homepage` and subpackage names are read. Template presence is recorded as `template` and never proves a published or accessible binary. |
-| `awesome-void-linux` | `discovery` | [Awesome Void Linux](https://github.com/oSoWoSo/awesome-void-linux) | Curated markdown discovery index, not a package repository. Repository content is GPL-3.0; only entry names, URLs, short descriptions, section headings and source filenames are extracted into the optional top-level `discovery` list. Entries never enter package counts or official snapshots and are linked to a package only by matching homepage URL. |
+VUP index sources: [core](https://github.com/VUP-Linux/vup/releases/download/core-x86_64-current/x86_64-repodata), [browsers](https://github.com/VUP-Linux/vup/releases/download/browsers-x86_64-current/x86_64-repodata), [communication](https://github.com/VUP-Linux/vup/releases/download/communication-x86_64-current/x86_64-repodata), [education](https://github.com/VUP-Linux/vup/releases/download/education-x86_64-current/x86_64-repodata), [editors](https://github.com/VUP-Linux/vup/releases/download/editors-x86_64-current/x86_64-repodata), [emulators](https://github.com/VUP-Linux/vup/releases/download/emulators-x86_64-current/x86_64-repodata), [games](https://github.com/VUP-Linux/vup/releases/download/games-x86_64-current/x86_64-repodata), [language-runtime-managers](https://github.com/VUP-Linux/vup/releases/download/language-runtime-managers-x86_64-current/x86_64-repodata), [language-servers](https://github.com/VUP-Linux/vup/releases/download/language-servers-x86_64-current/x86_64-repodata), [languages](https://github.com/VUP-Linux/vup/releases/download/languages-x86_64-current/x86_64-repodata), [multimedia](https://github.com/VUP-Linux/vup/releases/download/multimedia-x86_64-current/x86_64-repodata), [networking](https://github.com/VUP-Linux/vup/releases/download/networking-x86_64-current/x86_64-repodata), [productivity](https://github.com/VUP-Linux/vup/releases/download/productivity-x86_64-current/x86_64-repodata), [utilities](https://github.com/VUP-Linux/vup/releases/download/utilities-x86_64-current/x86_64-repodata).
 
-The official Void repositories remain the authoritative official binary
-inventory. Khame, OCO and Awesome Void Linux entries are kept distinct by role
-and availability. See `docs/kvoidcat-awesome-discovery.md`.
+Binary repositories provide package metadata including names, versions, source package names, short descriptions and homepages. Package metadata remains subject to each package's licence. Template availability does not prove that a binary is published. Discovery entries are not packages and do not enter package totals.
 
 ## Third-party sources
 
@@ -53,99 +51,22 @@ and availability. See `docs/kvoidcat-awesome-discovery.md`.
 | `debtags` | Tags | [debtags.debian.org](https://debtags.debian.org/) | GPL-2. Only tag names are used. |
 | `pypi` | Classifiers | [pypi.org](https://pypi.org/) | Classifiers are package metadata under each package's license. Only classifier strings are used. |
 | `repology` | Category names | [repology.org](https://repology.org/) | No data license is published. The maintainer states that Repology imposes no additional restrictions on aggregate data; see [Repology](#repology). |
-| upstream project summary | Short functional description for otherwise unclassified packages | Code-host README of the package homepage (GitHub, GitLab, Codeberg) | README content remains under each project's license. Only the first prose paragraph is read transiently to apply local rules; it is cached under `.cache/kvoidcat/` and is not published in the catalogue or web export. |
-
-## Project-internal values
-
-| Source ID | Meaning |
-| --- | --- |
-| `override` | A named package decision from `overrides.json`. |
-| `rule` | A family rule from `rules.json`. |
-| `subpackage` | The entry is a subpackage and takes its category from the base package through `of`. |
-
-These values describe decisions made in this repository. The taxonomy,
-mappings, rules and overrides are dedicated to the public domain under
-CC0 1.0; see `LICENSE-DATA`.
+| upstream project summary | Short functional description for otherwise unclassified packages | Code-host README of the package homepage (GitHub, GitLab, GitGud, Codeberg) | README content remains under each project's license. Introductory prose paragraphs are read separately to apply functional rules for unresolved packages, with a bounded request budget (40 per resolver run) and seven-day cache. Fenced code is skipped, descriptive About or Overview sections are included, and usage, installation or build sections stop the introduction so later paragraphs do not replace the project's function. GitHub Pages project URLs can identify the corresponding GitHub README. GitHub repository metadata from `api.github.com` verifies an exact project-name, repository URL and client homepage cross-link for dependency-free GUI client relationships. README and metadata responses are cached under `.cache/kvoidcat/` and are not published in the catalogue or web export. |
 
 ## Repology
 
-Repology publishes no data license. The footer on every page says "Code
-licensed under GPLv3+", which covers the updater and the web application,
-not the database. The dump server README and the API documentation contain
-no license terms either; the API page sets rate limits and a User-Agent
-requirement for bulk clients.
+Repology's code is licensed under GPLv3+. Its maintainer discusses the lack of a separate data licence in [Specify data license](https://github.com/repology/repology-rs/issues/108) and states the intended absence of additional restrictions on aggregate data. The underlying source repositories retain their own terms. KVoidCat uses factual category labels and identity evidence rather than redistributing the database.
 
-The maintainer opened an issue about this gap on 1 July 2019. It is still
-open as of 9 December 2026:
+## Catalogue and web export
 
-> It's time to specify a license for the data we provide. IANAL so I'm not
-> sure how to handle the individual licenses of each repository we support,
-> but there should at least be a note that Repology does not impose any
-> additional restrictions on aggregate data (e.g. CC0). Need a page under
-> Docs and a note in the footer linking to it.
->
-> AMDmi3, "Specify data license",
-> [repology/repology-rs#108](https://github.com/repology/repology-rs/issues/108)
+The catalogue publishes normalized categories, tags, confidence, classification sources, package inheritance and availability. The website also displays package descriptions, homepages and versions from repository metadata. Upstream project summaries are not redistributed. The source labels `override`, `rule` and `subpackage` identify project classifications and inherited categories.
 
-KVoidCat reads package names, source names, binary names and effective
-names from the dump only to match Void packages to Repology rows. It stores
-two values from a matching row: the repository name and the category value.
-It does not store or publish project identity data, descriptions,
-maintainers, links or version status. The build uses a cached identity map
-(`.cache/kvoidcat/repology-voidlinux.json`) only to find matching rows; the
-map is not part of the repository or the published data.
+Project-authored catalogue data is dedicated to the public domain under [CC0 1.0](LICENSE-DATA). The dedication does not extend to third-party material. Keep this file and [NOTICE](NOTICE) with redistributed catalogue data.
 
-Repology copied those categories from the source repositories listed
-above, so the extracted values are short factual labels rather than
-Repology's own editorial work. The snapshot is
-`data/repology-categories.json`.
+Community classification contributions are data contributions under CC0 1.0. Their acceptance requires maintainer review; attribution is recorded separately.
 
-Incremental API responses are stored separately in the untracked cache
-`.cache/kvoidcat/repology-api-cache.jsonl` with timestamps and provenance.
-The build reads that cache only when `--repology-api-cache` is passed.
-The API client identifies itself with a User-Agent linking to the project
-repository and uses at most one sequential request per second by default.
+## Trademarks and corrections
 
-If Repology publishes a formal data license, this section and the snapshot
-note will be updated to cite it.
+Product and project names are used for identification. Trademarks belong to their respective owners. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries. KVoidCat is independent and is not endorsed by its data providers.
 
-## Web export
-
-The optional web export (`scripts/export_web.py`, later
-`kvoidcat export-web`) adds three fields from the Void Linux repodata:
-`short_desc`, `homepage` and `version`. With `--repositories` it reads those
-fields from all configured repository caches. The void-packages tree is
-distributed under its `COPYING` license (BSD-2-Clause). Package descriptions
-and homepages remain subject to the terms of the respective packages.
-
-`data/web-extras.json` holds metadata for packages that are not in the
-repodata, such as `kxbps`. Those entries are project data under CC0 1.0.
-
-## Attribution
-
-`catalog.json` does not carry per-package source URLs. Attribution works
-through the `source` field on each entry, this file and `NOTICE`. The web
-interface shows the source next to each package.
-
-The taxonomy, the mapping tables and the normalized tags are project work
-under CC0 1.0. The raw labels they map are short facts from the sources
-listed above.
-
-If you republish the catalog or the web export, keep `NOTICE` and this
-file with the data.
-
-## Trademarks
-
-Product and project names are used for identification; any associated trademarks belong to their respective owners. Linux® is the registered trademark of Linus Torvalds in the U.S. and other countries.
-
-KVoidCat is independent and is not affiliated with, sponsored by or endorsed by the Void Linux project or the providers of its data sources.
-
-## Reporting a problem
-
-Write to khame.dev@protonmail.com if a source is missing, misattributed or
-used beyond its terms. Include the package name and the source ID from the
-catalog.
-
-Community classification contributions
---------------------------------------
-Package classification proposals submitted through public pull requests are data contributions under LICENSE-DATA (CC0 1.0). Their acceptance and later publication require maintainer review and authoritative private validation. Contribution provenance is kept separately from classification logic.
+Report missing or misattributed sources to khame.dev@protonmail.com, including the package name and source ID.

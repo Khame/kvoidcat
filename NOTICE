@@ -32,35 +32,10 @@ contents.
 
 ## Package repository inventories
 
-The catalogue reads package inventories from the repositories configured in
-`repositories.json`:
-
-- Official Void Linux repositories (`current`, `nonfree`, `multilib`,
-  `multilib/nonfree`, `debug`) at `repo-default.voidlinux.org`. Package
-  metadata remains under the terms of each package.
-- The Khame XBPS repository at `https://khame.github.io/void-packages/`, an
-  owner-maintained binary repository and not an official Void Linux
-  repository. The repository files are MIT licensed; package metadata remains
-  under each package's license.
-- oSoWoSo OCO binaries at `https://repo.osowoso.org/x86_64/`, a community
-  binary repository, not an official Void Linux repository. Package metadata
-  remains under each package's license.
-- oSoWoSo OCO templates at `https://github.com/oSoWoSo/oco` (Codeberg mirror
-  `https://codeberg.org/oSoWoSo/oco`), a community template collection
-  distributed under its `LICENSE` (BSD-2-Clause-style). Template presence is
-  recorded as `template` availability and does not prove a published or
-  accessible binary package.
-- Awesome Void Linux at
-  `https://github.com/oSoWoSo/awesome-void-linux` (website
-  `https://void.osowoso.org/`), a curated discovery index distributed under
-  GPL-3.0. Only entry names, URLs, short descriptions, section headings and
-  source filenames are extracted into the optional top-level `discovery` list.
-  Discovery entries are not packages and never prove binary or template
-  availability.
-
-Official, owner, community and discovery source metadata is kept distinct in
-the optional per-package `repositories` map, the top-level `repositories`
-metadata and the optional top-level `discovery` list.
+See [SOURCES.md](SOURCES.md) for the current inventory providers, upstream
+links and applicable terms. Official, owner, community and discovery
+sources remain distinct. Binary and template availability are not
+interchangeable; discovery entries are not packages.
 
 ## Repology
 
@@ -91,8 +66,7 @@ category names only.
 For packages still unclassified after repository metadata and local rules,
 KVoidCat may read the first prose paragraph of a project README from a
 supported code host (GitHub, GitLab or Codeberg) to apply the same local
-rules. README text remains under each project's license, is cached only under
-`.cache/kvoidcat/` and is not redistributed in the catalogue or web export.
+rules. README text remains under each project's license and is not redistributed in the catalogue or web export.
 
 ## Web export
 
@@ -115,4 +89,4 @@ records.
 
 Community classification contributions
 --------------------------------------
-Package classification proposals submitted through public pull requests are data contributions under LICENSE-DATA (CC0 1.0). Their acceptance and later publication require maintainer review and authoritative private validation. Contribution provenance is kept separately from classification logic.
+Package classification proposals submitted through public pull requests are data contributions under LICENSE-DATA (CC0 1.0). Their acceptance and later publication require maintainer review and validation. Contribution provenance is kept separately from classification logic.
