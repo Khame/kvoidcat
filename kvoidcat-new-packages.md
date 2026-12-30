@@ -2,7 +2,7 @@
 
 ## 2026-12-30
 
-New packages: 832
+New packages: 833
 
 - `12to11` — other
 - `FhazEditor` — other
@@ -836,6 +836,7 @@ New packages: 832
 - `zkpurge` — other
 - `zoneminder` — network
 - `zsh-theme-powerlevel10k` — utilities
+- `socket-activate` — other
 
 ## 2026-12-28
 
