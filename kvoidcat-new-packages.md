@@ -2,7 +2,7 @@
 
 ## 2026-12-30
 
-New packages: 833
+New packages: 835
 
 - `12to11` — other
 - `FhazEditor` — other
@@ -837,6 +837,8 @@ New packages: 833
 - `zoneminder` — network
 - `zsh-theme-powerlevel10k` — utilities
 - `socket-activate` — other
+- `distrobox-dbg` — subpackage of `distrobox`
+- `mgba-32bit` — subpackage of `mgba`
 
 ## 2026-12-28
 
