@@ -17,7 +17,7 @@ KVoidCat combines package inventory metadata and classification evidence. A pack
 | Universal Repo | community | 115 | [Universal Repo](https://universalrepo.pages.dev/void/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
 | SonicDE | community | 233 | [SonicDE](https://github.com/sonicde-void/sonicde-void/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
 | Sofijacom | community | 70 | [Sofijacom](https://github.com/sofijacom/void-package/releases/latest/download/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
-| DUX | community | 17 | [DUX](https://void.duxlabs.dev/dux-repo/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
+| DUX | community | 18 | [DUX](https://void.duxlabs.dev/dux-repo/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
 | DMS | community | 4 | [DMS](https://void.duxlabs.dev/dms/current/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
 | Hyprland (Sofijacom) | community | 33 | [Hyprland (Sofijacom)](https://raw.githubusercontent.com/sofijacom/hyprland-void/repository-x86_64-glibc/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
 | COSMIC | community | 39 | [COSMIC](https://repo.sys109.de/repo/x86_64/x86_64-repodata) | Binary inventory; individual package metadata retains its licence. |
