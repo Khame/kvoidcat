@@ -6,11 +6,11 @@ KVoidCat is an independent, unofficial catalogue of Void Linux packages. Browse 
 
 | Metric | Count |
 | --- | ---: |
-| Packages | 30,368 |
-| Categorized | 11,207 |
-| Subpackages | 19,159 |
-| Unclassified | 2 |
-| Conflicts | 7,662 |
+| Packages | 30,382 |
+| Categorized | 11,183 |
+| Subpackages | 19,199 |
+| Unclassified | 0 |
+| Conflicts | 9,186 |
 | Repositories | 24 |
 
 Counts include subpackages. Packages available from several repositories are counted once in the catalogue. Source templates do not imply binary availability.
