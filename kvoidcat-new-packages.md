@@ -1,5 +1,24 @@
 # New packages
 
+## 2026-12-31
+
+New packages: 14
+
+- `HiGHS` — science-math/math
+- `HiGHS-32bit` — subpackage of `HiGHS`
+- `HiGHS-dbg` — subpackage of `HiGHS`
+- `HiGHS-devel` — subpackage of `HiGHS`
+- `HiGHS-devel-32bit` — subpackage of `HiGHS`
+- `appmenu-gtk4-module` — subpackage of `vala-panel-appmenu`
+- `appmenu-gtk4-module-32bit` — subpackage of `vala-panel-appmenu`
+- `appmenu-gtk4-module-dbg` — subpackage of `vala-panel-appmenu`
+- `python3-flint` — libraries
+- `python3-flint-dbg` — subpackage of `python3-flint`
+- `python3-xkbcommon` — libraries
+- `python3-xkbcommon-dbg` — subpackage of `python3-xkbcommon`
+- `xenity` — desktop-environments
+- `xenity-dbg` — subpackage of `xenity`
+
 ## 2026-12-30
 
 New packages: 835
@@ -472,7 +491,7 @@ New packages: 835
 - `readest-bin` — office/e-books
 - `renCal` — office/calendar
 - `resterm` — network
-- `reynfetch` — other
+- `reynfetch` — utilities/system-info
 - `river-status` — desktop-environments/panels
 - `rox-filer2` — utilities/file-managers
 - `ruffle` — audio-video/players
@@ -836,7 +855,7 @@ New packages: 835
 - `zkpurge` — system/boot
 - `zoneminder` — network
 - `zsh-theme-powerlevel10k` — utilities
-- `socket-activate` — other
+- `socket-activate` — system/administration
 - `distrobox-dbg` — subpackage of `distrobox`
 - `mgba-32bit` — subpackage of `mgba`
 
