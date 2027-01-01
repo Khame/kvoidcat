@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "package": "rivalcfg",
+  "kind": "override",
+  "cat": "system",
+  "sub": "settings",
+  "reason": "bo lubie galaretkę :)"
+}
