@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "package": "kxbps",
+  "kind": "override",
+  "cat": "system",
+  "sub": "administration",
+  "reason": "bo tak"
+}
