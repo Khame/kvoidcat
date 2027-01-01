@@ -47,6 +47,21 @@ Counts include subpackages. Packages available from several repositories are cou
 
 The [taxonomy](taxonomy.json) defines the categories, subcategories and tags. Catalogue entries provide classification, confidence, source attribution and repository availability; subpackages can inherit their base package's classification through `of`.
 
+## How the catalogue is built
+
+```mermaid
+flowchart TD
+    A[Void-compatible repositories] --> B[Package inventory]
+    B --> C[Classification]
+    C --> D[Validation]
+    D --> E[Catalogue release]
+    E --> F[KVoidCat website]
+```
+
+Configured Void-compatible repositories and source templates define the package inventory. External metadata helps classify existing packages but does not add packages to that inventory. Catalogue updates are validated before publication.
+
+See [Data sources](SOURCES.md) and the [taxonomy](taxonomy.json) for further information.
+
 ## Contributions
 
 Use **Suggest a correction** on the website or follow [CONTRIBUTING.md](CONTRIBUTING.md). Proposals require maintainer review before publication.
