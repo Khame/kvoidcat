@@ -1,4 +1,4 @@
-## Package contribution
+## Package or repository contribution
 
 - [ ] I agree to contribute under LICENSE-DATA.
 

@@ -1,6 +1,6 @@
-# Contributing package classifications
+# Contributing
 
-Package proposals require maintainer approval before publication; passing validation does not imply acceptance.
+Package and repository proposals require maintainer approval before publication; passing validation does not imply acceptance.
 
 KVoidCat uses one main category, an optional subcategory and optional tags per base package. Consult [taxonomy.json](taxonomy.json) and the [contribution schema](contributions/schema.json).
 
@@ -34,6 +34,11 @@ Example (illustrative only; do not submit this placeholder):
 Fields: `version` must be 1; `package` must match the filename exactly; `kind` is override or extra; `cat`, optional `sub` and optional `tags` use the published taxonomy; `reason` is required; `evidence` is a list of HTTPS URLs, required and nonempty for `extra` and optional for `override`. Omit unused optional fields.
 
 Do not submit secrets, personal information, executable code, changes to taxonomy/schema/workflows or fabricated evidence. To retract an accepted contribution or propose changes to the taxonomy, contact the maintainer instead of deleting a contribution file.
+
+## Propose a repository
+
+Open a PR adding `contributions/repositories/<id>.json` with its name, type, HTTPS source URL, reason and evidence, following the [repository proposal example](contributions/repositories/README.md).
+Merging records the proposal; the maintainer must separately review and enable the source before its packages enter the catalogue.
 
 ## Validation and publication
 

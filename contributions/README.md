@@ -1,5 +1,7 @@
 # Package contributions
 
+To propose a new package repository, use the [repository proposal format](repositories/README.md) in a separate PR.
+
 Add one JSON file per exact package name under `packages/`. Read
 [CONTRIBUTING.md](../CONTRIBUTING.md) and choose classifications from
 [taxonomy.json](../taxonomy.json). These are illustrative examples, not entries

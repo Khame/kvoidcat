@@ -1,4 +1,4 @@
-name: Validate package contributions
+name: Validate contributions
 
 on:
   pull_request:
@@ -41,20 +41,30 @@ jobs:
             rm -rf "$work"
           }
           trap finish EXIT
-          echo '## Package contribution validation' >> "$summary"
+          echo '## Contribution validation' >> "$summary"
           echo 'Public checks are preliminary; private inventory validation and maintainer review are required.' >> "$summary"
-          mkdir "$work/instances"
+          mkdir -p "$work/instances/packages" "$work/instances/repositories"
           git show "$BASE_SHA:contributions/schema.json" > "$work/schema.json"
+          git show "$BASE_SHA:contributions/repository-schema.json" > "$work/repository-schema.json"
           base=$(git merge-base "$BASE_SHA" "$HEAD_SHA")
           git diff --name-status -z --no-renames "$base" "$HEAD_SHA" > "$work/changes"
           count=0
+          package_count=0
           while IFS= read -r -d '' status && IFS= read -r -d '' path; do
             if [[ "$status" != A && "$status" != M ]]; then
-              echo "Only added or modified package contributions are allowed."
+              echo "Only added or modified contribution JSON files are allowed."
               exit 1
             fi
-            if [[ ! "$path" =~ ^contributions/packages/([A-Za-z0-9][A-Za-z0-9+._-]{0,199})\.json$ ]]; then
-              echo "Changes outside the package contribution directory require maintainer review."
+            if [[ "$path" =~ ^contributions/packages/([A-Za-z0-9][A-Za-z0-9+._-]{0,199})\.json$ ]]; then
+              category=packages
+              identity=package
+              schema="$work/schema.json"
+            elif [[ "$path" =~ ^contributions/repositories/([a-z0-9][a-z0-9-]{0,99})\.json$ ]]; then
+              category=repositories
+              identity=id
+              schema="$work/repository-schema.json"
+            else
+              echo "Changes outside the contribution JSON directories require maintainer review."
               exit 1
             fi
             package="${BASH_REMATCH[1]}"
@@ -62,18 +72,26 @@ jobs:
             [[ "$mode" == 100644 ]] || { echo "Only regular JSON files are allowed."; exit 1; }
             size=$(git cat-file -s "$HEAD_SHA:$path")
             [[ "$size" -le 32768 ]] || { echo "Contribution exceeds size limit."; exit 1; }
-            git show "$HEAD_SHA:$path" > "$work/instances/$package.json"
-            jq -e -s --arg package "$package" 'length == 1 and (.[0] | type == "object" and .package == $package)' "$work/instances/$package.json" >/dev/null
+            instance="$work/instances/$category/$package.json"
+            git show "$HEAD_SHA:$path" > "$instance"
+            jq -e -s --arg package "$package" --arg identity "$identity" 'length == 1 and (.[0] | type == "object" and .[$identity] == $package)' "$instance" >/dev/null
             # jq enforces JSON syntax; the YAML loader additionally rejects duplicate keys.
-            "$RUNNER_TEMP/validator/bin/check-jsonschema" --force-filetype yaml --schemafile "$work/schema.json" "$work/instances/$package.json"
-            kind=$(jq -r '.kind' "$work/instances/$package.json")
-            proposal=$(jq -c '{cat, sub, tags}' "$work/instances/$package.json")
-            printf '\n### %s\n- Kind: %s\n- Format: valid\n- Proposed: `%s`\n' "$package" "$kind" "$proposal" >> "$summary"
+            "$RUNNER_TEMP/validator/bin/check-jsonschema" --force-filetype yaml --schemafile "$schema" "$instance"
             count=$((count + 1))
             [[ "$count" -le 100 ]] || { echo "Too many contributions in one PR."; exit 1; }
+            kind=$(jq -r '.kind' "$instance")
+            if [[ "$category" == repositories ]]; then
+              printf '\n### Repository: %s\n- Kind: %s\n- Format: valid\n- Maintainer review and separate activation required.\n' "$package" "$kind" >> "$summary"
+              continue
+            fi
+            package_count=$((package_count + 1))
+            proposal=$(jq -c '{cat, sub, tags}' "$instance")
+            printf '\n### %s\n- Kind: %s\n- Format: valid\n- Proposed: `%s`\n' "$package" "$kind" "$proposal" >> "$summary"
           done < "$work/changes"
-          [[ "$count" -gt 0 ]] || { echo "No package contributions found."; exit 1; }
-          if curl --fail --silent --show-error --location --max-time 60 --max-filesize 100000000 https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json -o "$work/catalog.json" && jq -e '.packages | type == "object"' "$work/catalog.json" >/dev/null; then
+          [[ "$count" -gt 0 ]] || { echo "No contributions found."; exit 1; }
+          if [[ "$package_count" -eq 0 ]]; then
+            echo 'Repository proposals validated; source URLs were not fetched and no source was enabled.' >> "$summary"
+          elif curl --fail --silent --show-error --location --max-time 60 --max-filesize 100000000 https://github.com/Khame/kvoidcat/releases/latest/download/catalog-latest.json -o "$work/catalog.json" && jq -e '.packages | type == "object"' "$work/catalog.json" >/dev/null; then
             while IFS= read -r -d '' file; do
               package=$(jq -r '.package' "$file")
               kind=$(jq -r '.kind' "$file")
@@ -90,7 +108,7 @@ jobs:
               else
                 echo "Inconclusive: package absent from released catalog; private repository validation is required." | tee -a "$summary"
               fi
-            done < <(find "$work/instances" -maxdepth 1 -name '*.json' -print0)
+            done < <(find "$work/instances/packages" -maxdepth 1 -name '*.json' -print0)
           else
             echo "Inconclusive: released catalog unavailable; private review required." | tee -a "$summary"
           fi
