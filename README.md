@@ -49,14 +49,19 @@ The [taxonomy](taxonomy.json) defines the categories, subcategories and tags. Ca
 
 ## How the catalogue is built
 
-```mermaid
-flowchart TD
-    A[Void-compatible repositories] --> B[Package inventory]
-    B --> C[Classification]
-    C --> D[Validation]
-    D --> E[Catalogue release]
-    E --> F[KVoidCat website]
-```
+<p align="center">
+  <strong>Void-compatible repositories</strong><br>
+  ↓<br>
+  <strong>Package inventory</strong><br>
+  ↓<br>
+  <strong>Classification</strong><br>
+  ↓<br>
+  <strong>Validation</strong><br>
+  ↓<br>
+  <strong>Catalogue release</strong><br>
+  ↓<br>
+  <strong>KVoidCat website</strong>
+</p>
 
 Configured Void-compatible repositories and source templates define the package inventory. External metadata helps classify existing packages but does not add packages to that inventory. Catalogue updates are validated before publication.
 
@@ -65,6 +70,14 @@ See [Data sources](SOURCES.md) and the [taxonomy](taxonomy.json) for further inf
 ## Contributions
 
 Use **Suggest a correction** on the website or follow [CONTRIBUTING.md](CONTRIBUTING.md). Proposals require maintainer review before publication.
+
+## Development and AI
+
+KVoidCat is designed and maintained by Khame, with all source code written entirely by artificial intelligence.
+
+Every part of the code is manually reviewed, understood and tested locally by Khame before being accepted. Readability, clarity and maintainability are fundamental requirements. No code is accepted unless its purpose and behaviour are fully understood.
+
+AI handles the implementation, while Khame retains full control over the project's architecture, quality and development decisions.
 
 ## Licences and attribution
 
