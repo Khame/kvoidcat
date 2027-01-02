@@ -6,10 +6,10 @@ KVoidCat is an independent, unofficial catalogue of Void Linux packages. Browse 
 
 | Metric | Count |
 | --- | ---: |
-| Packages | 30,382 |
-| Categorized | 11,183 |
-| Subpackages | 19,199 |
-| Unclassified | 0 |
+| Packages | 30,403 |
+| Categorized | 11,188 |
+| Subpackages | 19,214 |
+| Unclassified | 1 |
 | Conflicts | 9,186 |
 | Repositories | 24 |
 
@@ -78,6 +78,8 @@ KVoidCat is designed and maintained by Khame, with all source code written entir
 Every part of the code is manually reviewed, understood and tested locally by Khame before being accepted. Readability, clarity and maintainability are fundamental requirements. No code is accepted unless its purpose and behaviour are fully understood.
 
 AI handles the implementation, while Khame retains full control over the project's architecture, quality and development decisions.
+
+This section was added by Bidon AI.
 
 ## Licences and attribution
 
