@@ -1,5 +1,31 @@
 # New packages
 
+## 2027-01-02
+
+New packages: 21
+
+- `ibus-uim` — subpackage of `uim`
+- `ibus-uim-dbg` — subpackage of `uim`
+- `oxwc` — desktop-environments/compositors
+- `sonic-frameworks-sso` — libraries
+- `sonic-frameworks-sso-devel` — subpackage of `sonic-frameworks-sso`
+- `sonic-text-editor` — utilities/editors
+- `sonic-text-editor-library` — libraries
+- `sonic-write` — utilities/editors
+- `uim-fep` — subpackage of `uim`
+- `uim-fep-dbg` — subpackage of `uim`
+- `uim-gtk4` — subpackage of `uim`
+- `uim-gtk4-dbg` — subpackage of `uim`
+- `uim-m17n` — subpackage of `uim`
+- `uim-m17n-dbg` — subpackage of `uim`
+- `uim-mozc` — subpackage of `uim`
+- `uim-mozc-dbg` — subpackage of `uim`
+- `uim-wayland` — subpackage of `uim`
+- `uim-wayland-dbg` — subpackage of `uim`
+- `uim-xkb` — subpackage of `uim`
+- `uim-xkb-dbg` — subpackage of `uim`
+- `standalone-socket-activate` — unresolved
+
 ## 2026-12-31
 
 New packages: 14
